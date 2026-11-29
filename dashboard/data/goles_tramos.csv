@@ -1,8 +1,8 @@
 equipo,tramo,a_favor,en_contra
 Nacional,1-15,11,9
 Nacional,16-30,10,8
-Nacional,31-45,14,8
-Nacional,46-60,15,6
+Nacional,31-45,15,8
+Nacional,46-60,15,7
 Nacional,61-75,17,3
 Nacional,76-90,23,6
 América,1-15,7,8
@@ -25,8 +25,8 @@ Bucaramanga,61-75,7,6
 Bucaramanga,76-90,14,9
 Santa Fe,1-15,7,2
 Santa Fe,16-30,8,6
-Santa Fe,31-45,12,4
-Santa Fe,46-60,9,10
+Santa Fe,31-45,12,5
+Santa Fe,46-60,10,10
 Santa Fe,61-75,15,10
 Santa Fe,76-90,21,16
 Medellín,1-15,4,5

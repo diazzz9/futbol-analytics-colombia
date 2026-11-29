@@ -18115,3 +18115,10 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 18114,401936054,5484,85,0,amarilla,Yellow Card,False,False,Sebastián Valencia
 18115,401936054,5484,90,3,amarilla,Yellow Card,False,False,Jorge Arias
 18116,401936054,8109,90,11,roja,Red Card,False,False,Yani Quintero
+18117,401936045,5264,11,0,amarilla,Yellow Card,False,False,Andrés Sarmiento
+18118,401936045,5264,24,0,amarilla,Yellow Card,False,False,Andrés Reyes
+18119,401936045,5264,44,0,gol,Penalty - Scored,True,False,Alfredo Morelos
+18120,401936045,5488,45,2,amarilla,Yellow Card,False,False,Víctor Moreno
+18121,401936045,5488,52,0,amarilla,Yellow Card,False,False,Emanuel Olivera
+18122,401936045,5488,60,0,gol,Goal,False,False,Emerson Rodríguez
+18123,401936045,5264,64,0,amarilla,Yellow Card,False,False,Marlos Moreno
