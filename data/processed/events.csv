@@ -14834,7 +14834,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 14833,401850729,7915,18,0,gol,Penalty - Scored,True,False,Carlos Cortés
 14834,401850729,4928,30,0,amarilla,Yellow Card,False,False,Joan Cajares
 14835,401850729,7915,40,0,roja,Red Card,False,False,Juan Pertúz
-14836,401850729,4928,72,0,amarilla,Yellow Card,False,False,Miguel Silva Bruno
+14836,401850729,4928,72,0,amarilla,Yellow Card,False,False,Miguel Silva
 14837,401850729,4928,85,0,amarilla,Yellow Card,False,False,Yesid Díaz
 14838,401850729,4928,87,0,roja,Red Card,False,False,
 14839,401850729,7915,90,2,amarilla,Yellow Card,False,False,Leider Riascos
@@ -15206,7 +15206,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 15205,401850775,4928,88,0,gol,Goal,False,False,Andrés Arroyo
 15206,401850775,5480,90,0,amarilla,Yellow Card,False,False,Arlen Banguero
 15207,401850775,4928,90,2,amarilla,Yellow Card,False,False,Yesid Díaz
-15208,401850775,4928,90,6,amarilla,Yellow Card,False,False,Miguel Silva Bruno
+15208,401850775,4928,90,6,amarilla,Yellow Card,False,False,Miguel Silva
 15209,401850778,9761,3,0,amarilla,Yellow Card,False,False,Ever Meza
 15210,401850778,9761,13,0,gol,Goal,False,False,Jesús Muñoz
 15211,401850778,9761,16,0,amarilla,Yellow Card,False,False,Jair Castillo
@@ -18126,3 +18126,15 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 18125,401936044,2919,66,0,amarilla,Yellow Card,False,False,Juan Castano
 18126,401936044,2690,80,0,gol,Goal,False,False,John Montaño
 18127,401936044,2690,90,3,amarilla,Yellow Card,False,False,Eder Chaux
+18128,401936053,2672,8,0,amarilla,Yellow Card,False,False,Daniel Giraldo
+18129,401936053,6137,21,0,gol,Goal - Header,False,False,Carlos Romaña
+18130,401936053,6137,38,0,gol,Goal,False,False,Enmerson Batalla
+18131,401936053,6137,44,0,amarilla,Yellow Card,False,False,Fredy Salazar
+18132,401936053,2672,45,2,amarilla,Yellow Card,False,False,Nicolas Benedetti
+18133,401936053,2672,47,0,amarilla,Yellow Card,False,False,Pedro Gallese
+18134,401936053,6137,53,0,gol,Goal,False,False,Enmerson Batalla
+18135,401936053,2672,81,0,gol,Own Goal,False,True,Carlos Romaña
+18136,401936053,6137,90,2,gol,Goal,False,False,Enmerson Batalla
+18137,401936046,8109,73,0,amarilla,Yellow Card,False,False,Josen Escobar
+18138,401936046,5484,77,0,gol,Goal,False,False,Francisco Chaverra
+18139,401936046,5484,82,0,amarilla,Yellow Card,False,False,Jaine Barreiro
