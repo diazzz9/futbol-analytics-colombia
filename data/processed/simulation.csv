@@ -1,9 +1,9 @@
 team_id,grupo,cabeza_de_serie,puesto_fase1,pts_esperados,p_final,p_campeon,partidos_jugados,simulaciones,name
-5264,A,True,1,10.07,0.4976,0.2953,0,20000,Atlético Nacional
-2919,A,False,8,6.63,0.0996,0.0392,0,20000,Once Caldas
-5488,A,False,5,8.43,0.2294,0.1132,0,20000,Independiente Santa Fe
-2690,A,False,6,7.76,0.1736,0.0777,0,20000,Independiente Medellín
-8109,B,True,2,9.02,0.3784,0.193,0,20000,América de Cali
-6137,B,False,4,8.13,0.2242,0.0992,0,20000,Atlético Bucaramanga
-5484,B,False,7,8.76,0.2856,0.1412,0,20000,Millonarios
-2672,B,False,3,6.65,0.1118,0.0412,0,20000,Deportivo Cali
+5264,A,True,1,10.07,0.4976,0.3005,0,20000,Atlético Nacional
+2919,A,False,8,6.63,0.1016,0.0425,0,20000,Once Caldas
+5488,A,False,5,8.42,0.2291,0.1156,0,20000,Independiente Santa Fe
+2690,A,False,6,7.75,0.1716,0.0775,0,20000,Independiente Medellín
+8109,B,True,2,9.0,0.3745,0.1853,0,20000,América de Cali
+6137,B,False,4,8.21,0.233,0.1034,0,20000,Atlético Bucaramanga
+5484,B,False,7,8.71,0.2798,0.1356,0,20000,Millonarios
+2672,B,False,3,6.63,0.1126,0.0397,0,20000,Deportivo Cali
