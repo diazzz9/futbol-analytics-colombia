@@ -1,4 +1,4 @@
 modelo,partidos,accuracy,log_loss,brier
-Frecuencias históricas,638,0.4671,1.0574,0.6383
-Elo,638,0.4765,1.0436,0.6228
-Poisson (este modelo),638,0.4984,1.0129,0.6075
+Frecuencias históricas,640,0.4672,1.0575,0.6383
+Elo,640,0.475,1.0438,0.623
+Poisson (este modelo),640,0.4984,1.013,0.6076

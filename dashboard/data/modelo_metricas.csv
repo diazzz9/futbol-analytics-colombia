@@ -1,4 +1,4 @@
 modelo,partidos,acierto_pct,log_loss,brier
-Frecuencias históricas,638,46.7,1.057,0.638
-Elo,638,47.6,1.044,0.623
-Poisson (este modelo),638,49.8,1.013,0.608
+Frecuencias históricas,640,46.7,1.058,0.638
+Elo,640,47.5,1.044,0.623
+Poisson (este modelo),640,49.8,1.013,0.608
