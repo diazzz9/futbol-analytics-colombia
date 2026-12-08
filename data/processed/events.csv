@@ -12360,7 +12360,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 12359,730501,5488,54,0,gol,Goal,False,False,Angelo Rodríguez
 12360,730501,5488,65,0,amarilla,Yellow Card,False,False,Edwar López
 12361,730501,9761,77,0,gol,Goal,False,False,Mayer Gil
-12362,730501,5488,85,0,amarilla,Yellow Card,False,False,Tomás Molina
+12362,730501,5488,85,0,amarilla,Yellow Card,False,False,Tomas Molina
 12363,730501,9761,86,0,gol,Goal,False,False,Jesús Figueroa
 12364,730501,9761,90,4,gol,Goal,False,False,Jhon Valoyes
 12365,730502,2690,14,0,amarilla,Yellow Card,False,False,Jherson Mosquera
@@ -14582,7 +14582,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 14581,761981,5488,42,0,gol,Penalty - Scored,True,False,Hugo Rodallega
 14582,761981,5488,51,0,amarilla,Yellow Card,False,False,Víctor Moreno
 14583,761981,4928,83,0,amarilla,Yellow Card,False,False,Sebastián Valencia
-14584,761981,5488,88,0,amarilla,Yellow Card,False,False,Tomás Molina
+14584,761981,5488,88,0,amarilla,Yellow Card,False,False,Tomas Molina
 14585,761981,4928,90,3,amarilla,Yellow Card,False,False,Kevin Balanta
 14586,761981,5488,90,3,amarilla,Yellow Card,False,False,Andrés Mosquera
 14587,761981,4928,90,5,roja,Red Card,False,False,Jordan Garcia
