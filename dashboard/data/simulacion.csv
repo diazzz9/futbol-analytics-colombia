@@ -1,9 +1,9 @@
 equipo,grupo,cabeza,puesto_fase1,pts_esperados,p_final,p_campeon,partidos_jugados,simulaciones
-Nacional,A,sí,1,9.94,48.4,28.7,0,20000
-América,B,sí,2,9.0,37.8,18.9,0,20000
-Millonarios,B,no,7,8.7,28.1,13.9,0,20000
-Santa Fe,A,no,5,8.49,23.6,12.1,0,20000
-Bucaramanga,B,no,4,8.19,22.9,10.4,0,20000
-Medellín,A,no,6,7.89,18.6,8.7,0,20000
-Cali,B,no,3,6.65,11.2,3.8,0,20000
-Once Caldas,A,no,8,6.52,9.4,3.7,0,20000
+Nacional,A,sí,1,9.92,47.7,28.8,0,20000
+América,B,sí,2,8.89,36.0,17.9,0,20000
+Millonarios,B,no,7,8.66,27.6,13.2,0,20000
+Santa Fe,A,no,5,8.49,24.0,12.2,0,20000
+Bucaramanga,B,no,4,8.33,24.5,11.4,0,20000
+Medellín,A,no,6,7.88,18.4,8.6,0,20000
+Cali,B,no,3,6.72,11.9,4.1,0,20000
+Once Caldas,A,no,8,6.54,9.9,3.9,0,20000

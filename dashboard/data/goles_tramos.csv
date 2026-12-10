@@ -7,22 +7,22 @@ Nacional,61-75,17,4
 Nacional,76-90,23,6
 América,1-15,8,9
 América,16-30,14,4
-América,31-45,10,8
+América,31-45,10,9
 América,46-60,12,4
 América,61-75,13,2
-América,76-90,8,11
-Cali,1-15,9,2
-Cali,16-30,4,2
-Cali,31-45,10,8
-Cali,46-60,9,10
+América,76-90,9,12
+Cali,1-15,9,3
+Cali,16-30,5,2
+Cali,31-45,11,8
+Cali,46-60,9,11
 Cali,61-75,10,10
 Cali,76-90,11,5
 Bucaramanga,1-15,9,6
 Bucaramanga,16-30,10,8
-Bucaramanga,31-45,16,9
+Bucaramanga,31-45,17,9
 Bucaramanga,46-60,9,6
 Bucaramanga,61-75,7,6
-Bucaramanga,76-90,15,10
+Bucaramanga,76-90,16,11
 Santa Fe,1-15,8,2
 Santa Fe,16-30,8,7
 Santa Fe,31-45,13,5
@@ -35,10 +35,10 @@ Medellín,31-45,7,16
 Medellín,46-60,11,5
 Medellín,61-75,10,8
 Medellín,76-90,15,10
-Millonarios,1-15,6,2
-Millonarios,16-30,8,5
-Millonarios,31-45,12,10
-Millonarios,46-60,14,9
+Millonarios,1-15,7,2
+Millonarios,16-30,8,6
+Millonarios,31-45,12,11
+Millonarios,46-60,15,9
 Millonarios,61-75,11,7
 Millonarios,76-90,12,8
 Once Caldas,1-15,11,6
