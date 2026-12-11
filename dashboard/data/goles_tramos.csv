@@ -2,9 +2,9 @@ equipo,tramo,a_favor,en_contra
 Nacional,1-15,11,10
 Nacional,16-30,11,9
 Nacional,31-45,15,8
-Nacional,46-60,15,7
-Nacional,61-75,17,4
-Nacional,76-90,23,6
+Nacional,46-60,16,8
+Nacional,61-75,17,5
+Nacional,76-90,24,6
 América,1-15,8,9
 América,16-30,14,4
 América,31-45,10,9
@@ -26,15 +26,15 @@ Bucaramanga,76-90,16,11
 Santa Fe,1-15,8,2
 Santa Fe,16-30,8,7
 Santa Fe,31-45,13,5
-Santa Fe,46-60,10,10
+Santa Fe,46-60,11,10
 Santa Fe,61-75,15,10
-Santa Fe,76-90,21,16
+Santa Fe,76-90,22,16
 Medellín,1-15,4,5
 Medellín,16-30,14,10
 Medellín,31-45,7,16
-Medellín,46-60,11,5
+Medellín,46-60,11,6
 Medellín,61-75,10,8
-Medellín,76-90,15,10
+Medellín,76-90,15,11
 Millonarios,1-15,7,2
 Millonarios,16-30,8,6
 Millonarios,31-45,12,11
@@ -44,9 +44,9 @@ Millonarios,76-90,12,8
 Once Caldas,1-15,11,6
 Once Caldas,16-30,2,7
 Once Caldas,31-45,11,9
-Once Caldas,46-60,6,7
-Once Caldas,61-75,11,9
-Once Caldas,76-90,17,12
+Once Caldas,46-60,7,8
+Once Caldas,61-75,12,9
+Once Caldas,76-90,17,13
 Tolima,1-15,8,6
 Tolima,16-30,11,7
 Tolima,31-45,9,7

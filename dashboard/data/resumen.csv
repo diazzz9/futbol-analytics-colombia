@@ -1,21 +1,21 @@
 equipo,torneo,pos,pts,pj,gf,gc,dg,ppp,ppp_cambio,torneo_previo,lider,brecha,racha5,pts5,ultimo_rival,ultimo_marcador,ultimo_cond,ultimo_fecha,partidos_total,hasta
-Nacional,Clausura 2026,1,40,19,38,18,20,2.11,-0.09,2026 I,Nacional,0,EGEEP,6,Medellín,0-2,visitante,2026-12-06,2204,2026-12-08
-América,Clausura 2026,2,39,19,33,12,21,2.05,0.43,2026 I,Nacional,1,GEPEP,5,Bucaramanga,1-2,local,2026-12-08,2204,2026-12-08
-Cali,Clausura 2026,3,35,19,28,12,16,1.84,0.42,2026 I,Nacional,5,PEPEE,3,Millonarios,2-2,visitante,2026-12-08,2204,2026-12-08
-Bucaramanga,Clausura 2026,4,35,19,31,17,14,1.84,0.63,2026 I,Nacional,5,PEGGG,10,América,2-1,visitante,2026-12-08,2204,2026-12-08
-Santa Fe,Clausura 2026,5,34,19,30,18,12,1.79,0.27,2026 I,Nacional,6,PGEEG,8,Once Caldas,1-0,visitante,2026-12-06,2204,2026-12-08
-Medellín,Clausura 2026,6,32,19,29,25,4,1.68,0.31,2026 I,Nacional,8,GPGPG,9,Nacional,2-0,local,2026-12-06,2204,2026-12-08
-Millonarios,Clausura 2026,7,30,19,27,16,11,1.58,0.21,2026 I,Nacional,10,GEGPE,8,Cali,2-2,local,2026-12-08,2204,2026-12-08
-Once Caldas,Clausura 2026,8,28,19,23,19,4,1.47,-0.15,2026 I,Nacional,12,EPPGP,4,Santa Fe,0-1,local,2026-12-06,2204,2026-12-08
-Tolima,Clausura 2026,9,27,19,25,23,2,1.42,-0.19,2026 I,Nacional,13,PPGGE,7,Cali,2-2,visitante,2026-11-14,2204,2026-12-08
-Cúcuta,Clausura 2026,10,27,19,21,26,-5,1.42,0.58,2026 I,Nacional,13,PPGPG,6,Jaguares,2-0,local,2026-11-14,2204,2026-12-08
-Águilas Doradas,Clausura 2026,11,25,19,22,22,0,1.32,-0.05,2026 I,Nacional,15,PGGPP,6,Medellín,0-1,local,2026-11-14,2204,2026-12-08
-Llaneros,Clausura 2026,12,24,19,21,24,-3,1.26,0.1,2026 I,Nacional,16,PPGGE,7,Chicó,0-0,local,2026-11-12,2204,2026-12-08
-Junior,Clausura 2026,13,22,19,26,27,-1,1.16,-0.6,2026 I,Nacional,18,GEPGG,10,Pasto,1-0,visitante,2026-11-12,2204,2026-12-08
-Inter Bogotá,Clausura 2026,14,20,19,22,27,-5,1.05,-0.28,2026 I,Nacional,20,GPGPP,6,Santa Fe,0-2,local,2026-11-13,2204,2026-12-08
-Chicó,Clausura 2026,15,20,19,15,29,-14,1.05,0.16,2026 I,Nacional,20,GEPGE,8,Llaneros,0-0,visitante,2026-11-12,2204,2026-12-08
-Alianza,Clausura 2026,16,18,19,18,33,-15,0.95,0.06,2026 I,Nacional,22,GPPPP,3,Millonarios,0-2,visitante,2026-11-14,2204,2026-12-08
-Pereira,Clausura 2026,17,17,19,16,28,-12,0.89,0.36,2026 I,Nacional,23,EGPPP,4,América,0-2,local,2026-11-14,2204,2026-12-08
-Pasto,Clausura 2026,18,15,19,13,30,-17,0.79,-0.83,2026 I,Nacional,25,GPGPP,6,Junior,0-1,local,2026-11-12,2204,2026-12-08
-Jaguares,Clausura 2026,19,13,19,17,37,-20,0.68,-0.27,2026 I,Nacional,27,GPPPP,3,Cúcuta,0-2,visitante,2026-11-14,2204,2026-12-08
-Fortaleza,Clausura 2026,20,12,19,17,29,-12,0.63,-0.53,2026 I,Nacional,28,EPPPP,1,Bucaramanga,0-1,visitante,2026-11-14,2204,2026-12-08
+Nacional,Clausura 2026,1,40,19,38,18,20,2.11,-0.09,2026 I,Nacional,0,GEEPE,6,Once Caldas,2-2,local,2026-12-09,2206,2026-12-09
+América,Clausura 2026,2,39,19,33,12,21,2.05,0.43,2026 I,Nacional,1,GEPEP,5,Bucaramanga,1-2,local,2026-12-08,2206,2026-12-09
+Cali,Clausura 2026,3,35,19,28,12,16,1.84,0.42,2026 I,Nacional,5,PEPEE,3,Millonarios,2-2,visitante,2026-12-08,2206,2026-12-09
+Bucaramanga,Clausura 2026,4,35,19,31,17,14,1.84,0.63,2026 I,Nacional,5,PEGGG,10,América,2-1,visitante,2026-12-08,2206,2026-12-09
+Santa Fe,Clausura 2026,5,34,19,30,18,12,1.79,0.27,2026 I,Nacional,6,GEEGG,11,Medellín,2-0,local,2026-12-09,2206,2026-12-09
+Medellín,Clausura 2026,6,32,19,29,25,4,1.68,0.31,2026 I,Nacional,8,PGPGP,6,Santa Fe,0-2,visitante,2026-12-09,2206,2026-12-09
+Millonarios,Clausura 2026,7,30,19,27,16,11,1.58,0.21,2026 I,Nacional,10,GEGPE,8,Cali,2-2,local,2026-12-08,2206,2026-12-09
+Once Caldas,Clausura 2026,8,28,19,23,19,4,1.47,-0.15,2026 I,Nacional,12,PPGPE,4,Nacional,2-2,visitante,2026-12-09,2206,2026-12-09
+Tolima,Clausura 2026,9,27,19,25,23,2,1.42,-0.19,2026 I,Nacional,13,PPGGE,7,Cali,2-2,visitante,2026-11-14,2206,2026-12-09
+Cúcuta,Clausura 2026,10,27,19,21,26,-5,1.42,0.58,2026 I,Nacional,13,PPGPG,6,Jaguares,2-0,local,2026-11-14,2206,2026-12-09
+Águilas Doradas,Clausura 2026,11,25,19,22,22,0,1.32,-0.05,2026 I,Nacional,15,PGGPP,6,Medellín,0-1,local,2026-11-14,2206,2026-12-09
+Llaneros,Clausura 2026,12,24,19,21,24,-3,1.26,0.1,2026 I,Nacional,16,PPGGE,7,Chicó,0-0,local,2026-11-12,2206,2026-12-09
+Junior,Clausura 2026,13,22,19,26,27,-1,1.16,-0.6,2026 I,Nacional,18,GEPGG,10,Pasto,1-0,visitante,2026-11-12,2206,2026-12-09
+Inter Bogotá,Clausura 2026,14,20,19,22,27,-5,1.05,-0.28,2026 I,Nacional,20,GPGPP,6,Santa Fe,0-2,local,2026-11-13,2206,2026-12-09
+Chicó,Clausura 2026,15,20,19,15,29,-14,1.05,0.16,2026 I,Nacional,20,GEPGE,8,Llaneros,0-0,visitante,2026-11-12,2206,2026-12-09
+Alianza,Clausura 2026,16,18,19,18,33,-15,0.95,0.06,2026 I,Nacional,22,GPPPP,3,Millonarios,0-2,visitante,2026-11-14,2206,2026-12-09
+Pereira,Clausura 2026,17,17,19,16,28,-12,0.89,0.36,2026 I,Nacional,23,EGPPP,4,América,0-2,local,2026-11-14,2206,2026-12-09
+Pasto,Clausura 2026,18,15,19,13,30,-17,0.79,-0.83,2026 I,Nacional,25,GPGPP,6,Junior,0-1,local,2026-11-12,2206,2026-12-09
+Jaguares,Clausura 2026,19,13,19,17,37,-20,0.68,-0.27,2026 I,Nacional,27,GPPPP,3,Cúcuta,0-2,visitante,2026-11-14,2206,2026-12-09
+Fortaleza,Clausura 2026,20,12,19,17,29,-12,0.63,-0.53,2026 I,Nacional,28,EPPPP,1,Bucaramanga,0-1,visitante,2026-11-14,2206,2026-12-09

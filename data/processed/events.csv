@@ -17,7 +17,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 16,626499,8109,84,0,amarilla,Yellow Card,False,False,Jorge Segura
 17,626500,7445,28,0,amarilla,Yellow Card,False,False,Yoiver González
 18,626500,7445,43,0,gol,Goal,False,False,Pablo Lima
-19,626500,5488,45,0,amarilla,Yellow Card,False,False,Alejandro Gutiérrez
+19,626500,5488,45,0,amarilla,Yellow Card,False,False,Alejandro Gutierrez
 20,626500,5488,52,0,amarilla,Yellow Card,False,False,José Ortiz
 21,626500,5488,62,0,amarilla,Yellow Card,False,False,Jerson Malagón
 22,626500,7445,62,0,amarilla,Yellow Card,False,False,Pablo Lima
@@ -121,8 +121,8 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 120,626490,5264,90,2,gol,Goal,False,False,Dorlan Pabón
 121,626485,9761,28,0,amarilla,Yellow Card,False,False,Yhorman Hurtado
 122,626485,17374,76,0,amarilla,Yellow Card,False,False,Edilberto Gómez
-123,626489,9773,46,0,gol,Own Goal,False,True,Víctor Moreno
-124,626489,2690,56,0,amarilla,Yellow Card,False,False,Víctor Moreno
+123,626489,9773,46,0,gol,Own Goal,False,True,Victor Moreno
+124,626489,2690,56,0,amarilla,Yellow Card,False,False,Victor Moreno
 125,626489,9773,74,0,gol,Goal,False,False,Darwin López
 126,626489,9773,79,0,amarilla,Yellow Card,False,False,Leonardo Flores
 127,626486,8109,5,0,amarilla,Yellow Card,False,False,Diego Novoa
@@ -410,7 +410,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 409,626450,2690,47,0,amarilla,Yellow Card,False,False,Adrián Arregui
 410,626450,7445,67,0,amarilla,Yellow Card,False,False,Yoiver González
 411,626450,2690,68,0,amarilla,Yellow Card,False,False,Juan Mosquera
-412,626450,2690,78,0,roja,Red Card,False,False,Víctor Moreno
+412,626450,2690,78,0,roja,Red Card,False,False,Victor Moreno
 413,626450,7445,79,0,amarilla,Yellow Card,False,False,Andrés Correa
 414,626450,7445,88,0,amarilla,Yellow Card,False,False,Francisco Chaverra
 415,626450,2690,90,1,amarilla,Yellow Card,False,False,Germán Gutiérrez
@@ -544,9 +544,9 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 543,626442,8109,45,0,amarilla,Yellow Card,False,False,Jorge Segura
 544,626442,7445,51,0,amarilla,Yellow Card,False,False,Andrés Correa
 545,626442,7445,54,0,amarilla,Yellow Card,False,False,Juan Mahecha
-546,626442,8109,74,0,amarilla,Yellow Card,False,False,Lucho Sánchez
+546,626442,8109,74,0,amarilla,Yellow Card,False,False,Luis Sánchez
 547,626442,8109,86,0,amarilla,Yellow Card,False,False,Marlon Torres
-548,626442,8109,90,3,gol,Goal,False,False,Lucho Sánchez
+548,626442,8109,90,3,gol,Goal,False,False,Luis Sánchez
 549,626430,5488,12,0,gol,Goal - Header,False,False,Carlos Sánchez
 550,626430,2690,83,0,amarilla,Yellow Card,False,False,Germán Gutiérrez
 551,626430,5488,88,0,amarilla,Yellow Card,False,False,Leandro Castellanos
@@ -882,7 +882,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 881,626397,2690,25,0,gol,Goal,False,False,Juan Mosquera
 882,626397,8109,34,0,gol,Goal,False,False,Deiner Quiñónez
 883,626397,2690,40,0,gol,Goal,False,False,Diber Cambindo
-884,626397,2690,61,0,amarilla,Yellow Card,False,False,Víctor Moreno
+884,626397,2690,61,0,amarilla,Yellow Card,False,False,Victor Moreno
 885,626397,2690,73,0,amarilla,Yellow Card,False,False,Andres Cadavid
 886,626397,2690,90,11,amarilla,Yellow Card,False,False,David Loaiza
 887,626401,7445,10,0,gol,Goal,False,False,David Camacho
@@ -1026,7 +1026,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 1025,626384,17374,89,0,amarilla,Yellow Card,False,False,Joel Contreras
 1026,626384,17374,90,3,roja,Red Card,False,False,Roberto Vanegas
 1027,626384,17374,90,6,amarilla,Yellow Card,False,False,Jonathan Lopera
-1028,626377,2690,21,0,amarilla,Yellow Card,False,False,Víctor Moreno
+1028,626377,2690,21,0,amarilla,Yellow Card,False,False,Victor Moreno
 1029,626377,2690,33,0,amarilla,Yellow Card,False,False,Andres Cadavid
 1030,626377,2690,34,0,amarilla,Yellow Card,False,False,Adrián Arregui
 1031,626377,5486,35,0,gol,Penalty - Scored,True,False,Carlos Ramirez
@@ -1315,7 +1315,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 1314,626351,5481,90,6,amarilla,Yellow Card,False,False,Andrés Montero
 1315,626337,6137,16,0,amarilla,Yellow Card,False,False,Jefferson Gómez
 1316,626337,6137,21,0,gol,Goal,False,False,Dayro Moreno
-1317,626337,2690,32,0,gol,Goal,False,False,Víctor Moreno
+1317,626337,2690,32,0,gol,Goal,False,False,Victor Moreno
 1318,626337,6137,38,0,gol,Goal,False,False,Dayro Moreno
 1319,626337,6137,46,0,amarilla,Yellow Card,False,False,Michel Acosta
 1320,626337,2690,59,0,gol,Goal,False,False,Luciano Pons
@@ -1719,7 +1719,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 1718,635124,5264,73,0,amarilla,Yellow Card,False,False,Daniel Mantilla
 1719,635124,5484,90,2,amarilla,Yellow Card,False,False,Jader Valencia
 1720,635124,5264,90,5,amarilla,Yellow Card,False,False,Kevin Mier
-1721,635121,5481,10,0,amarilla,Yellow Card,False,False,Julián Palacios
+1721,635121,5481,10,0,amarilla,Yellow Card,False,False,Julián Palacio
 1722,635121,7445,13,0,amarilla,Yellow Card,False,False,Juan Mahecha
 1723,635121,7445,17,0,amarilla,Yellow Card,False,False,Andrés Correa
 1724,635121,5481,25,0,amarilla,Yellow Card,False,False,Iván Rojas
@@ -1761,7 +1761,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 1760,635127,4815,82,0,amarilla,Yellow Card,False,False,Carlos Esparragoza
 1761,635127,4815,90,4,roja,Red Card,False,False,Fredy Hinestroza
 1762,635127,5264,90,5,roja,Red Card,False,False,Nelson Palacio
-1763,635126,5481,10,0,amarilla,Yellow Card,False,False,Julián Palacios
+1763,635126,5481,10,0,amarilla,Yellow Card,False,False,Julián Palacio
 1764,635126,5489,10,0,gol,Goal - Header,False,False,Sergio Mosquera
 1765,635126,5481,45,0,amarilla,Yellow Card,False,False,Juan Zapata
 1766,635126,5489,63,0,amarilla,Yellow Card,False,False,Jonathan Marulanda
@@ -2281,12 +2281,12 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 2280,626789,5489,79,0,gol,Goal,False,False,Yohandry Orozco
 2281,626789,5489,87,0,amarilla,Yellow Card,False,False,Leider Riascos
 2282,626789,5488,90,0,gol,Goal - Header,False,False,Harold Rivera
-2283,626789,5488,90,3,amarilla,Yellow Card,False,False,Alejandro Gutiérrez
+2283,626789,5488,90,3,amarilla,Yellow Card,False,False,Alejandro Gutierrez
 2284,626789,5488,90,4,amarilla,Yellow Card,False,False,Jeferson Rivas
 2285,626786,4815,4,0,gol,Goal,False,False,César Haydar
 2286,626786,4815,25,0,gol,Goal - Volley,False,False,Walmer Pacheco
 2287,626786,4815,37,0,amarilla,Yellow Card,False,False,César Haydar
-2288,626786,2690,42,0,amarilla,Yellow Card,False,False,Víctor Moreno
+2288,626786,2690,42,0,amarilla,Yellow Card,False,False,Victor Moreno
 2289,626786,4815,51,0,gol,Goal,False,False,Carlos Bacca
 2290,626786,4815,55,0,amarilla,Yellow Card,False,False,Daniel Giraldo
 2291,626786,2690,58,0,gol,Goal,False,False,Jaen Pineda
@@ -2476,11 +2476,11 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 2475,626769,5489,90,2,amarilla,Yellow Card,False,False,Michael Rangel
 2476,626769,5489,90,3,roja,Red Card,False,False,Michael Rangel
 2477,626769,4815,90,7,amarilla,Yellow Card,False,False,Iván Rossi
-2478,626766,9762,36,0,gol,Own Goal,False,True,Víctor Moreno
+2478,626766,9762,36,0,gol,Own Goal,False,True,Victor Moreno
 2479,626766,9762,51,0,amarilla,Yellow Card,False,False,Jesús Rivas
 2480,626766,2690,70,0,amarilla,Yellow Card,False,False,Andrés Ricaurte
 2481,626766,9762,75,0,amarilla,Yellow Card,False,False,Mauricio Duarte
-2482,626766,2690,80,0,amarilla,Yellow Card,False,False,Víctor Moreno
+2482,626766,2690,80,0,amarilla,Yellow Card,False,False,Victor Moreno
 2483,626766,9762,82,0,gol,Penalty - Scored,True,False,Robinson Flores
 2484,626766,9762,83,0,amarilla,Yellow Card,False,False,Robinson Flores
 2485,626766,9762,90,2,gol,Goal,False,False,Fredy Salazar
@@ -2686,10 +2686,10 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 2685,626741,9761,70,0,amarilla,Yellow Card,False,False,Brayan Fernández
 2686,626741,9761,90,3,amarilla,Yellow Card,False,False,Richard Rentería
 2687,626783,2672,19,0,gol,Goal,False,False,Carlos Gonzalez
-2688,626783,2672,21,0,amarilla,Yellow Card,False,False,Edwin Castro
+2688,626783,2672,21,0,amarilla,Yellow Card,False,False,Edwin Fabri Castro
 2689,626783,2672,35,0,gol,Goal - Header,False,False,Teófilo Gutiérrez
 2690,626783,2672,61,0,amarilla,Yellow Card,False,False,Aldair Gutiérrez
-2691,626783,2672,73,0,roja,Red Card,False,False,Edwin Castro
+2691,626783,2672,73,0,roja,Red Card,False,False,Edwin Fabri Castro
 2692,626783,2672,89,0,amarilla,Yellow Card,False,False,Miguel Sánchez
 2693,626783,5485,90,3,amarilla,Yellow Card,False,False,Santiago Gómez
 2694,626834,5486,12,0,amarilla,Yellow Card,False,False,José Luis Sinisterra
@@ -3004,7 +3004,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 3003,626702,8109,62,0,amarilla,Yellow Card,False,False,Adrián Ramos
 3004,626702,5264,70,0,amarilla,Yellow Card,False,False,Cristian Devenish
 3005,626702,8109,73,0,amarilla,Yellow Card,False,False,Juan Portilla
-3006,626702,5264,89,0,amarilla,Yellow Card,False,False,Jhon Solís
+3006,626702,5264,89,0,amarilla,Yellow Card,False,False,Jhon Solis
 3007,626706,5488,25,0,amarilla,Yellow Card,False,False,Alejandro Moralez
 3008,626706,5488,34,0,amarilla,Yellow Card,False,False,Wilfrido De La Rosa
 3009,626706,5481,55,0,amarilla,Yellow Card,False,False,Santiago Norena
@@ -3095,11 +3095,11 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 3094,626695,4815,61,0,gol,Goal,False,False,Luis González
 3095,626695,6137,79,0,amarilla,Yellow Card,False,False,Bruno Teliz
 3096,626695,6137,90,6,roja,Red Card,False,False,Ronaldo Tavera
-3097,626693,2690,14,0,amarilla,Yellow Card,False,False,Víctor Moreno
+3097,626693,2690,14,0,amarilla,Yellow Card,False,False,Victor Moreno
 3098,626693,2690,20,0,amarilla,Yellow Card,False,False,Vladimir Hernández
 3099,626693,17374,35,0,amarilla,Yellow Card,False,False,Diego Chavez
 3100,626693,2690,50,0,amarilla,Yellow Card,False,False,Daniel Torres
-3101,626693,2690,62,0,gol,Goal,False,False,Víctor Moreno
+3101,626693,2690,62,0,gol,Goal,False,False,Victor Moreno
 3102,626693,2690,70,0,gol,Goal,False,False,Andrés Ricaurte
 3103,626693,17374,73,0,amarilla,Yellow Card,False,False,Ronaldo Lora
 3104,626693,2690,75,0,amarilla,Yellow Card,False,False,Juan Guillermo Arboleda
@@ -3147,7 +3147,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 3146,626685,9762,66,0,amarilla,Yellow Card,False,False,Marco Pérez
 3147,626685,9762,72,0,amarilla,Yellow Card,False,False,Kevin Castaño
 3148,626685,2672,74,0,gol,Penalty - Scored,True,False,Agustín Vuletich
-3149,626685,2672,88,0,amarilla,Yellow Card,False,False,Edwin Castro
+3149,626685,2672,88,0,amarilla,Yellow Card,False,False,Edwin Fabri Castro
 3150,626685,9762,90,3,gol,Goal - Header,False,False,Jeisson Quiñones
 3151,626688,8109,32,0,amarilla,Yellow Card,False,False,Daniel Mosquera
 3152,626688,10309,47,0,gol,Goal,False,False,Jarlín Quintero
@@ -3538,7 +3538,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 3537,656025,9762,45,4,amarilla,Yellow Card,False,False,Auli Oliveros
 3538,656025,9762,45,4,amarilla,Yellow Card,False,False,Juan Valencia
 3539,656025,2690,45,4,amarilla,Yellow Card,False,False,Luciano Pons
-3540,656025,2690,45,4,amarilla,Yellow Card,False,False,Víctor Moreno
+3540,656025,2690,45,4,amarilla,Yellow Card,False,False,Victor Moreno
 3541,656025,2690,55,0,gol,Penalty - Scored,True,False,Andres Cadavid
 3542,656025,2690,63,0,gol,Goal - Volley,False,False,Luciano Pons
 3543,656025,2690,74,0,amarilla,Yellow Card,False,False,Adrián Arregui
@@ -3585,7 +3585,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 3584,656029,5485,90,4,gol,Goal,False,False,Léiner Escalante
 3585,656029,5485,90,7,amarilla,Yellow Card,False,False,Camilo Ayala
 3586,656028,2690,20,0,gol,Goal - Header,False,False,Luciano Pons
-3587,656028,2690,33,0,amarilla,Yellow Card,False,False,Víctor Moreno
+3587,656028,2690,33,0,amarilla,Yellow Card,False,False,Victor Moreno
 3588,656028,2690,48,0,gol,Goal,False,False,Diber Cambindo
 3589,656028,2690,67,0,amarilla,Yellow Card,False,False,Adrián Arregui
 3590,656028,8109,74,0,gol,Penalty - Scored,True,False,Adrián Ramos
@@ -3604,7 +3604,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 3603,656026,5486,55,0,amarilla,Yellow Card,False,False,Brayan Léon Muñiz
 3604,656026,5488,73,0,amarilla,Yellow Card,False,False,Wilfrido De La Rosa
 3605,656026,5486,84,0,gol,Goal,False,False,Leonardo Castro
-3606,656026,5488,90,0,amarilla,Yellow Card,False,False,Alejandro Gutiérrez
+3606,656026,5488,90,0,amarilla,Yellow Card,False,False,Alejandro Gutierrez
 3607,656032,8109,45,1,gol,Goal,False,False,Adrián Ramos
 3608,656032,9762,79,0,gol,Goal - Header,False,False,Marco Pérez
 3609,656032,9762,81,0,amarilla,Yellow Card,False,False,Jeisson Quiñones
@@ -6109,7 +6109,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 6108,662742,5482,45,1,amarilla,Yellow Card,False,False,Wilfrido De La Rosa
 6109,662742,5482,57,0,amarilla,Yellow Card,False,False,Marcus Vinicius Felicio
 6110,662742,2919,58,0,roja,Red Card,False,False,
-6111,662742,2919,61,0,amarilla,Yellow Card,False,False,Juan David Cuesta
+6111,662742,2919,61,0,amarilla,Yellow Card,False,False,Juan Cuesta
 6112,662742,5482,73,0,amarilla,Yellow Card,False,False,Faber Gil
 6113,662742,5482,76,0,amarilla,Yellow Card,False,False,Andrés Ariza
 6114,662742,2919,83,0,amarilla,Yellow Card,False,False,Marlon Piedrahita
@@ -6189,7 +6189,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 6188,662753,2919,13,0,amarilla,Yellow Card,False,False,Álvaro Montaño
 6189,662753,2919,36,0,gol,Goal,False,False,Dayro Moreno
 6190,662753,2919,46,0,gol,Goal - Header,False,False,Dayro Moreno
-6191,662753,2919,57,0,amarilla,Yellow Card,False,False,Juan David Cuesta
+6191,662753,2919,57,0,amarilla,Yellow Card,False,False,Juan Cuesta
 6192,662753,5486,58,0,gol,Penalty - Scored,True,False,Carlos Ramirez
 6193,662753,2919,75,0,amarilla,Yellow Card,False,False,Luis Pérez
 6194,662753,5486,83,0,amarilla,Yellow Card,False,False,Jordy Monroy
@@ -6621,7 +6621,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 6620,662805,2690,59,0,roja,Red Card,False,False,Jonathan Marulanda
 6621,662805,2919,61,0,gol,Penalty - Scored,True,False,Dayro Moreno
 6622,662805,2690,65,0,gol,Goal,False,False,Daniel Torres
-6623,662805,2919,74,0,gol,Goal - Volley,False,False,Juan David Cuesta
+6623,662805,2919,74,0,gol,Goal - Volley,False,False,Juan Cuesta
 6624,662805,2690,78,0,gol,Goal,False,False,Anderson Plata
 6625,662799,2672,8,0,gol,Goal - Header,False,False,Gustavo Ramírez
 6626,662799,9761,11,0,amarilla,Yellow Card,False,False,Sebastian Acosta
@@ -6747,7 +6747,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 6746,662818,5485,71,0,gol,Goal - Volley,False,False,José Bernal
 6747,662818,17374,90,1,gol,Goal,False,False,Gustavo Torres
 6748,662821,10309,6,0,amarilla,Yellow Card,False,False,Freddy Espinal
-6749,662821,2919,9,0,amarilla,Yellow Card,False,False,Juan David Cuesta
+6749,662821,2919,9,0,amarilla,Yellow Card,False,False,Juan Cuesta
 6750,662821,10309,14,0,amarilla,Yellow Card,False,False,Carlos Pájaro
 6751,662821,10309,54,0,amarilla,Yellow Card,False,False,Darwin Andrade
 6752,662822,5486,71,0,amarilla,Yellow Card,False,False,Kener Valencia
@@ -6944,7 +6944,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 6943,662838,2690,80,0,amarilla,Yellow Card,False,False,Diego Moreno
 6944,662838,5485,89,0,amarilla,Yellow Card,False,False,Duvan Riascos
 6945,662838,2690,90,1,amarilla,Yellow Card,False,False,Daniel Londoño
-6946,662847,2919,45,3,amarilla,Yellow Card,False,False,Juan David Cuesta
+6946,662847,2919,45,3,amarilla,Yellow Card,False,False,Juan Cuesta
 6947,662847,2919,46,0,gol,Goal,False,False,David Lemos
 6948,662847,2919,76,0,amarilla,Yellow Card,False,False,Johar Mejía
 6949,662847,8109,77,0,gol,Goal,False,False,Edwin Cardona
@@ -7019,7 +7019,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 7018,662857,5485,90,5,amarilla,Yellow Card,False,False,Daniel Moreno
 7019,662857,5481,90,9,amarilla,Yellow Card,False,False,Santiago Norena
 7020,662853,2919,25,0,amarilla,Yellow Card,False,False,Jáider Riquett
-7021,662853,2919,32,0,amarilla,Yellow Card,False,False,Juan David Cuesta
+7021,662853,2919,32,0,amarilla,Yellow Card,False,False,Juan Cuesta
 7022,662853,2919,42,0,gol,Penalty - Scored,True,False,Dayro Moreno
 7023,662853,2919,49,0,amarilla,Yellow Card,False,False,Luis Pérez
 7024,662853,2919,57,0,amarilla,Yellow Card,False,False,Eder Chaux
@@ -7060,7 +7060,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 7059,662854,9762,90,1,gol,Penalty - Scored,True,False,Marco Pérez
 7060,662852,2690,7,0,gol,Penalty - Scored,True,False,Deiner Quiñónez
 7061,662852,2690,14,0,amarilla,Yellow Card,False,False,Miguel Monsalve
-7062,662852,2690,39,0,amarilla,Yellow Card,False,False,Juan David Cuesta
+7062,662852,2690,39,0,amarilla,Yellow Card,False,False,Juan Cuesta
 7063,662852,17374,41,0,amarilla,Yellow Card,False,False,Alain Guerrero
 7064,662852,2690,45,2,gol,Goal,False,False,Diego Moreno
 7065,662852,2690,46,0,gol,Goal,False,False,Diego Moreno
@@ -7310,7 +7310,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 7309,690704,4815,98,0,gol,Penalty - Scored,True,False,Léider Berrío
 7310,693593,10309,29,0,gol,Goal,False,False,Juan Camilo Roa
 7311,693593,9773,60,0,amarilla,Yellow Card,False,False,Santiago Roa Reyes
-7312,693588,5486,9,0,amarilla,Yellow Card,False,False,Nicolas Rengifo
+7312,693588,5486,9,0,amarilla,Yellow Card,False,False,Nicolás Rengifo
 7313,693588,5486,51,0,amarilla,Yellow Card,False,False,Carlos Garcés
 7314,693588,2672,68,0,amarilla,Yellow Card,False,False,Onel Acosta
 7315,693588,2672,69,0,amarilla,Yellow Card,False,False,Francisco Meza
@@ -7441,7 +7441,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 7440,693596,7445,79,0,amarilla,Yellow Card,False,False,Washington Ortega
 7441,693596,10309,84,0,amarilla,Yellow Card,False,False,Jaime Díaz
 7442,693594,5486,8,0,amarilla,Yellow Card,False,False,Jean Carlos Pestaña
-7443,693594,5486,31,0,amarilla,Yellow Card,False,False,Nicolas Rengifo
+7443,693594,5486,31,0,amarilla,Yellow Card,False,False,Nicolás Rengifo
 7444,693594,2690,41,0,amarilla,Yellow Card,False,False,Diego Moreno
 7445,693594,2690,57,0,amarilla,Yellow Card,False,False,Brayan Léon Muñiz
 7446,693594,2690,75,0,gol,Goal,False,False,Jaime Peralta
@@ -7536,7 +7536,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 7535,693619,9773,90,3,roja,Red Card,False,False,Diego Ruiz Molina
 7536,693619,9773,90,7,amarilla,Yellow Card,False,False,Juan Díaz
 7537,693615,4928,7,0,roja,Red Card,False,False,Alejandro Moralez
-7538,693615,5481,15,0,gol,Goal,False,False,Juan David Cuesta
+7538,693615,5481,15,0,gol,Goal,False,False,Juan Cuesta
 7539,693615,4928,40,0,gol,Goal,False,False,Kevin Madrid
 7540,693615,4928,43,0,amarilla,Yellow Card,False,False,César Hinestroza
 7541,693615,5481,49,0,amarilla,Yellow Card,False,False,William Hurtado
@@ -7947,7 +7947,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 7946,693667,5485,80,0,amarilla,Yellow Card,False,False,Camilo Ayala
 7947,693679,10309,8,0,gol,Goal,False,False,Kahiser Lenis
 7948,693679,5481,17,0,gol,Goal,False,False,William Hurtado
-7949,693679,5481,21,0,gol,Goal,False,False,Juan David Cuesta
+7949,693679,5481,21,0,gol,Goal,False,False,Juan Cuesta
 7950,693679,10309,50,0,amarilla,Yellow Card,False,False,Kahiser Lenis
 7951,693679,10309,63,0,amarilla,Yellow Card,False,False,Jaime Díaz
 7952,693679,5481,63,0,amarilla,Yellow Card,False,False,Tomás Maya
@@ -8079,7 +8079,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 8078,693692,5481,25,0,gol,Goal,False,False,Bayron Garces
 8079,693692,2919,37,0,amarilla,Yellow Card,False,False,Jorge Cardona
 8080,693692,5481,44,0,amarilla,Yellow Card,False,False,Bayron Garces
-8081,693692,5481,60,0,amarilla,Yellow Card,False,False,Juan David Cuesta
+8081,693692,5481,60,0,amarilla,Yellow Card,False,False,Juan Cuesta
 8082,693692,5481,65,0,amarilla,Yellow Card,False,False,Santiago Norena
 8083,693692,2919,71,0,amarilla,Yellow Card,False,False,Juan Patiño
 8084,693692,5481,72,0,roja,Red Card,False,False,Bayron Garces
@@ -8149,7 +8149,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 8148,693696,2919,90,0,gol,Goal,False,False,Dayro Moreno
 8149,693694,5481,14,0,gol,Goal,False,False,Luis Díaz
 8150,693694,5484,40,0,gol,Goal,False,False,David Silva
-8151,693694,5481,43,0,amarilla,Yellow Card,False,False,Juan David Cuesta
+8151,693694,5481,43,0,amarilla,Yellow Card,False,False,Juan Cuesta
 8152,693694,5481,47,0,amarilla,Yellow Card,False,False,Santiago Norena
 8153,693694,5481,54,0,amarilla,Yellow Card,False,False,William Hurtado
 8154,693694,5484,57,0,amarilla,Yellow Card,False,False,Delvin Alfonzo
@@ -8307,7 +8307,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 8306,693718,5481,72,0,amarilla,Yellow Card,False,False,Felix Charrupí
 8307,693718,5481,79,0,amarilla,Yellow Card,False,False,Bayron Garces
 8308,693717,2919,74,0,amarilla,Yellow Card,False,False,Sergio Palacios
-8309,693717,2919,79,0,amarilla,Yellow Card,False,False,Juan David Cuesta
+8309,693717,2919,79,0,amarilla,Yellow Card,False,False,Juan Cuesta
 8310,693717,2919,90,3,amarilla,Yellow Card,False,False,Álvaro Montaño
 8311,693719,10309,16,0,amarilla,Yellow Card,False,False,Felipe Mosquera
 8312,693719,5480,21,0,amarilla,Yellow Card,False,False,Henry Plazas
@@ -8811,7 +8811,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 8810,702321,2919,64,0,gol,Penalty - Scored,True,False,Dayro Moreno
 8811,702321,2919,68,0,amarilla,Yellow Card,False,False,Gustavo Torres
 8812,702321,2919,87,0,amarilla,Yellow Card,False,False,James Aguirre
-8813,702321,2919,90,3,amarilla,Yellow Card,False,False,Juan David Cuesta
+8813,702321,2919,90,3,amarilla,Yellow Card,False,False,Juan Cuesta
 8814,702322,5489,9,0,amarilla,Yellow Card,False,False,Yhorman Hurtado
 8815,702322,7445,23,0,gol,Goal,False,False,Johan Rojas
 8816,702322,5489,42,0,amarilla,Yellow Card,False,False,Alex Castro
@@ -9366,7 +9366,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 9365,714265,9761,58,0,roja,Red Card,False,False,Andrés Rentería
 9366,714265,9761,74,0,amarilla,Yellow Card,False,False,Misael Martínez
 9367,714265,9761,76,0,gol,Goal,False,False,Leonardo Saldaña
-9368,714265,5481,81,0,amarilla,Yellow Card,False,False,Juan David Cuesta
+9368,714265,5481,81,0,amarilla,Yellow Card,False,False,Juan Cuesta
 9369,714265,5481,86,0,gol,Goal,False,False,Bayron Garces
 9370,714265,9761,90,9,amarilla,Yellow Card,False,False,Royscer Colpa
 9371,714265,5481,90,11,amarilla,Yellow Card,False,False,Carlos Arboleda
@@ -9416,7 +9416,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 9415,714267,9773,41,0,amarilla,Yellow Card,False,False,Sebastian Moreno
 9416,714267,2919,45,5,amarilla,Yellow Card,False,False,Sergio Palacios
 9417,714267,9773,67,0,amarilla,Yellow Card,False,False,Andrés Alarcón
-9418,714267,2919,72,0,amarilla,Yellow Card,False,False,Juan David Cuesta
+9418,714267,2919,72,0,amarilla,Yellow Card,False,False,Juan Cuesta
 9419,714267,2919,90,2,amarilla,Yellow Card,False,False,Robert Mejía
 9420,714267,9773,90,6,amarilla,Yellow Card,False,False,Flabian Londoño
 9421,714270,5489,1,0,gol,Goal,False,False,Junior Hernández
@@ -9616,7 +9616,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 9615,714298,5484,40,0,amarilla,Yellow Card,False,False,Jader Valencia
 9616,714298,2919,45,2,gol,Goal,False,False,Jáider Riquett
 9617,714298,2919,68,0,amarilla,Yellow Card,False,False,Robert Mejía
-9618,714298,2919,90,1,amarilla,Yellow Card,False,False,Juan David Cuesta
+9618,714298,2919,90,1,amarilla,Yellow Card,False,False,Juan Cuesta
 9619,714298,5484,90,2,amarilla,Yellow Card,False,False,Danovis Banguero
 9620,714296,4928,6,0,amarilla,Yellow Card,False,False,Alejandro Moralez
 9621,714296,9761,8,0,amarilla,Yellow Card,False,False,Efraín Navarro
@@ -10065,7 +10065,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 10064,714353,5485,76,0,gol,Goal,False,False,Nicolás Gil
 10065,714353,5485,78,0,amarilla,Yellow Card,False,False,Cristian Arrieta
 10066,714353,5485,90,3,amarilla,Yellow Card,False,False,Santiago Tréllez
-10067,714353,2919,90,4,gol,Goal - Header,False,False,Juan David Cuesta
+10067,714353,2919,90,4,gol,Goal - Header,False,False,Juan Cuesta
 10068,714349,2690,52,0,amarilla,Yellow Card,False,False,Luis Sandoval
 10069,714349,2690,52,0,amarilla,Yellow Card,False,False,Brayan Léon Muñiz
 10070,714349,8109,58,0,amarilla,Yellow Card,False,False,Luis Gómez
@@ -10962,7 +10962,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 10961,730338,2919,45,4,gol,Goal,False,False,Michael Barrios
 10962,730338,6137,48,0,roja,Red Card,False,False,Leonardo Flores
 10963,730338,2919,55,0,gol,Goal,False,False,Dayro Moreno
-10964,730338,2919,75,0,amarilla,Yellow Card,False,False,Juan David Cuesta
+10964,730338,2919,75,0,amarilla,Yellow Card,False,False,Juan Cuesta
 10965,730338,6137,83,0,gol,Goal,False,False,Frank Castañeda
 10966,730338,6137,84,0,amarilla,Yellow Card,False,False,Jefferson Mena
 10967,730338,2919,90,4,amarilla,Yellow Card,False,False,Hugo Dorrego
@@ -11125,7 +11125,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 11124,730359,2919,82,0,gol,Goal,False,False,Dayro Moreno
 11125,730359,2919,84,0,amarilla,Yellow Card,False,False,Dayro Moreno
 11126,730359,5486,87,0,amarilla,Yellow Card,False,False,Kelvin Osorio
-11127,730359,2919,88,0,amarilla,Yellow Card,False,False,Juan David Cuesta
+11127,730359,2919,88,0,amarilla,Yellow Card,False,False,Juan Cuesta
 11128,730359,5486,90,7,amarilla,Yellow Card,False,False,Jeison Suárez
 11129,730359,2919,90,7,amarilla,Yellow Card,False,False,Jefry Zapata
 11130,730359,2919,90,9,amarilla,Yellow Card,False,False,Juan García
@@ -11366,7 +11366,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 11365,730384,5480,90,5,amarilla,Yellow Card,False,False,Sebastián Colón
 11366,730384,2672,90,8,amarilla,Yellow Card,False,False,Jarlan Barrera
 11367,730384,2672,90,8,amarilla,Yellow Card,False,False,Juan Angulo
-11368,730383,2919,29,0,amarilla,Yellow Card,False,False,Juan David Cuesta
+11368,730383,2919,29,0,amarilla,Yellow Card,False,False,Juan Cuesta
 11369,730383,5489,34,0,gol,Penalty - Scored,True,False,Gonzalo Lencina
 11370,730383,5489,44,0,amarilla,Yellow Card,False,False,Jhon Quiñónes
 11371,730383,5489,49,0,amarilla,Yellow Card,False,False,Andrés Arroyo
@@ -11591,7 +11591,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 11590,730462,7915,51,0,amarilla,Yellow Card,False,False,Juan José Vásquez
 11591,730462,2919,68,0,amarilla,Yellow Card,False,False,Jerson Malagón
 11592,730462,2919,80,0,amarilla,Yellow Card,False,False,Joel Contreras
-11593,730462,2919,90,0,amarilla,Yellow Card,False,False,Juan David Cuesta
+11593,730462,2919,90,0,amarilla,Yellow Card,False,False,Juan Cuesta
 11594,730462,2919,90,2,amarilla,Yellow Card,False,False,Luis Palacios
 11595,730482,8109,30,0,gol,Goal,False,False,Juan Fernando Quintero
 11596,730482,8109,33,0,amarilla,Yellow Card,False,False,Rafael Carrascal
@@ -13436,7 +13436,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 13435,750667,5488,45,2,gol,Goal,False,False,Hárold Mosquera
 13436,750667,5488,50,0,amarilla,Yellow Card,False,False,Elvis Perlaza
 13437,750667,2919,54,0,gol,Goal,False,False,Michael Barrios
-13438,750667,2919,61,0,amarilla,Yellow Card,False,False,Juan David Cuesta
+13438,750667,2919,61,0,amarilla,Yellow Card,False,False,Juan Cuesta
 13439,750667,5488,72,0,amarilla,Yellow Card,False,False,Angelo Rodríguez
 13440,750667,2919,87,0,amarilla,Yellow Card,False,False,Robert Mejía
 13441,750667,2919,90,8,amarilla,Yellow Card,False,False,Luis Palacios
@@ -14730,7 +14730,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 14729,401843154,5488,38,0,amarilla,Yellow Card,False,False,Iván Scarpeta
 14730,401843154,5488,50,0,gol,Goal,False,False,Christian Mafla
 14731,401843154,9762,79,0,amarilla,Yellow Card,False,False,Jaen Pineda
-14732,401843154,5488,79,0,amarilla,Yellow Card,False,False,Víctor Moreno
+14732,401843154,5488,79,0,amarilla,Yellow Card,False,False,Victor Moreno
 14733,401843154,9762,85,0,amarilla,Yellow Card,False,False,Iván Arboleda
 14734,401843150,6101,6,0,amarilla,Yellow Card,False,False,Sebastián Tamara
 14735,401843150,2919,8,0,amarilla,Yellow Card,False,False,Jaime Alvarado Hoyos
@@ -14740,7 +14740,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 14739,401843150,6101,53,0,amarilla,Yellow Card,False,False,Jaime Peralta
 14740,401843150,6101,53,0,roja,Red Card,False,False,Jaime Peralta
 14741,401843150,2919,62,0,gol,Penalty - Scored,True,False,Dayro Moreno
-14742,401843150,2919,84,0,amarilla,Yellow Card,False,False,Lucho Sánchez
+14742,401843150,2919,84,0,amarilla,Yellow Card,False,False,Luis Sánchez
 14743,401843150,2919,87,0,gol,Goal,False,False,Dayro Moreno
 14744,401843150,6101,90,2,amarilla,Yellow Card,False,False,Lucas Ríos
 14745,401843150,2919,90,6,amarilla,Yellow Card,False,False,Iván Rojas
@@ -14816,7 +14816,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 14815,401850725,4815,90,4,amarilla,Yellow Card,False,False,Juan David Rios
 14816,401850726,2919,58,0,amarilla,Yellow Card,False,False,Jorge Cardona
 14817,401850726,5488,62,0,amarilla,Yellow Card,False,False,Christian Mafla
-14818,401850726,5488,77,0,gol,Goal,False,False,Franco Fagundez
+14818,401850726,5488,77,0,gol,Goal,False,False,Franco Fagúndez
 14819,401850726,5488,87,0,amarilla,Yellow Card,False,False,Edwin Mosquera
 14820,401850726,2919,90,0,amarilla,Yellow Card,False,False,Jader Quiñónes
 14821,401850726,2919,90,3,gol,Goal - Header,False,False,Kevin Andres Cuesta Rodriguez
@@ -14861,13 +14861,13 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 14860,401850733,5486,17,0,amarilla,Yellow Card,False,False,Marco Pérez
 14861,401850733,5486,37,0,amarilla,Yellow Card,False,False,Ederson Moreno
 14862,401850733,5486,41,0,gol,Goal,False,False,Marco Pérez
-14863,401850733,5488,53,0,amarilla,Yellow Card,False,False,Víctor Moreno
+14863,401850733,5488,53,0,amarilla,Yellow Card,False,False,Victor Moreno
 14864,401850733,5486,55,0,gol,Goal - Free-kick,False,False,Yuber Quiñones
 14865,401850733,5488,57,0,amarilla,Yellow Card,False,False,Daniel Torres
 14866,401850733,5488,61,0,amarilla,Yellow Card,False,False,Edwin Mosquera
 14867,401850733,5488,63,0,gol,Goal - Header,False,False,Christian Mafla
 14868,401850733,5488,67,0,gol,Goal,False,False,Edwin Mosquera
-14869,401850733,5488,70,0,amarilla,Yellow Card,False,False,Franco Fagundez
+14869,401850733,5488,70,0,amarilla,Yellow Card,False,False,Franco Fagúndez
 14870,401850733,5488,79,0,roja,Red Card,False,False,Edwin Mosquera
 14871,401850733,5486,84,0,roja,Red Card,False,False,Walmer Pacheco
 14872,401850733,5488,90,0,amarilla,Yellow Card,False,False,Emanuel Olivera
@@ -14899,7 +14899,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 14898,401850735,7445,77,0,amarilla,Yellow Card,False,False,Ruben Manjarres
 14899,401850735,10309,84,0,gol,Goal - Header,False,False,Darwin López
 14900,401850735,7445,90,1,amarilla,Yellow Card,False,False,Wuilker Faríñez
-14901,401850736,2919,9,0,gol,Goal,False,False,Lucho Sánchez
+14901,401850736,2919,9,0,gol,Goal,False,False,Luis Sánchez
 14902,401850736,8109,19,0,gol,Goal - Volley,False,False,Mateo Castillo Márquez
 14903,401850736,2919,45,2,amarilla,Yellow Card,False,False,Jaime Alvarado Hoyos
 14904,401850736,2919,45,6,amarilla,Yellow Card,False,False,Kevin Tamayo
@@ -15149,7 +15149,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 15148,401850767,5264,59,0,amarilla,Yellow Card,False,False,Alfredo Morelos
 15149,401850767,4928,70,0,roja,Red Card,False,False,Teun Wilke
 15150,401850767,5264,75,0,gol,Goal,False,False,Marlos Moreno
-15151,401850768,5488,45,0,amarilla,Yellow Card,False,False,Víctor Moreno
+15151,401850768,5488,45,0,amarilla,Yellow Card,False,False,Victor Moreno
 15152,401850768,8109,45,0,amarilla,Yellow Card,False,False,Yeison Guzmán
 15153,401850768,8109,47,0,amarilla,Yellow Card,False,False,Jan Lucumí
 15154,401850768,8109,52,0,amarilla,Yellow Card,False,False,Marlon Torres
@@ -15315,7 +15315,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 15314,401850784,5484,74,0,gol,Goal - Header,False,False,Leonardo Castro
 15315,401850784,7445,82,0,gol,Goal,False,False,Kevin Parra
 15316,401850784,7445,90,0,amarilla,Yellow Card,False,False,Wuilker Faríñez
-15317,401850785,5488,22,0,gol,Goal,False,False,Víctor Moreno
+15317,401850785,5488,22,0,gol,Goal,False,False,Victor Moreno
 15318,401850785,5488,28,0,amarilla,Yellow Card,False,False,Andrés Mosquera
 15319,401850785,4815,29,0,gol,Penalty - Scored,True,False,Luis Muriel
 15320,401850785,5488,56,0,gol,Goal - Header,False,False,Iván Scarpeta
@@ -15655,7 +15655,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 15654,401850823,2672,49,0,amarilla,Yellow Card,False,False,Ronaldo Pájaro
 15655,401850823,2672,55,0,gol,Goal - Header,False,False,Julián Quiñónes
 15656,401850823,2672,73,0,amarilla,Yellow Card,False,False,Gustavo Cuéllar
-15657,401850823,5488,89,0,amarilla,Yellow Card,False,False,Víctor Moreno
+15657,401850823,5488,89,0,amarilla,Yellow Card,False,False,Victor Moreno
 15658,401850823,2672,89,0,amarilla,Yellow Card,False,False,Felipe Aguilar
 15659,401850823,2672,90,0,amarilla,Yellow Card,False,False,Juan Arango
 15660,401850823,5488,90,2,amarilla,Yellow Card,False,False,Andrés Mosquera
@@ -15874,7 +15874,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 15873,401850850,7915,33,0,amarilla,Yellow Card,False,False,Marlon Sierra
 15874,401850850,5488,37,0,amarilla,Yellow Card,False,False,
 15875,401850850,7915,48,0,gol,Goal - Header,False,False,Jhon Vásquez
-15876,401850850,5488,54,0,amarilla,Yellow Card,False,False,Víctor Moreno
+15876,401850850,5488,54,0,amarilla,Yellow Card,False,False,Victor Moreno
 15877,401850850,7915,70,0,amarilla,Yellow Card,False,False,Kevin Caicedo
 15878,401850850,7915,70,0,amarilla,Yellow Card,False,False,Dennis Quintero
 15879,401850850,5488,90,0,amarilla,Yellow Card,False,False,Emanuel Olivera
@@ -16012,7 +16012,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 16011,401850863,5484,75,0,amarilla,Yellow Card,False,False,David Silva
 16012,401850863,5488,76,0,gol,Goal - Header,False,False,Hugo Rodallega
 16013,401850863,5484,79,0,roja,Red Card,False,False,Rodrigo Contreras
-16014,401850863,5488,79,0,amarilla,Yellow Card,False,False,Víctor Moreno
+16014,401850863,5488,79,0,amarilla,Yellow Card,False,False,Victor Moreno
 16015,401850863,5484,90,0,amarilla,Yellow Card,False,False,Samuel Martín
 16016,401850863,5484,90,1,amarilla,Yellow Card,False,False,Sebastián Valencia
 16017,401850863,5484,90,2,amarilla,Yellow Card,False,False,
@@ -16073,7 +16073,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 16072,401850872,4928,86,0,gol,Own Goal,False,True,Hernán Ezequiel Lópes
 16073,401850872,9762,88,0,amarilla,Yellow Card,False,False,Andrés Ricaurte
 16074,401850873,5488,4,0,gol,Goal,False,False,Omar Fernández
-16075,401850873,5488,22,0,gol,Goal,False,False,Franco Fagundez
+16075,401850873,5488,22,0,gol,Goal,False,False,Franco Fagúndez
 16076,401850873,5488,33,0,gol,Goal,False,False,Hugo Rodallega
 16077,401850873,5488,42,0,amarilla,Yellow Card,False,False,Kilian Toscano
 16078,401850873,5488,82,0,amarilla,Yellow Card,False,False,Martín Palacios
@@ -16106,8 +16106,8 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 16105,401850874,5484,85,0,gol,Goal,False,False,Darwin Quintero
 16106,401850874,8109,86,0,amarilla,Yellow Card,False,False,Luis Mina
 16107,401850874,5484,90,3,amarilla,Yellow Card,False,False,Alex Moreno
-16108,401850877,2919,41,0,gol,Goal,False,False,Lucho Sánchez
-16109,401850877,2919,43,0,amarilla,Yellow Card,False,False,Lucho Sánchez
+16108,401850877,2919,41,0,gol,Goal,False,False,Luis Sánchez
+16109,401850877,2919,43,0,amarilla,Yellow Card,False,False,Luis Sánchez
 16110,401850877,7445,48,0,gol,Goal,False,False,Fabricio Sanguinetti
 16111,401850877,7445,52,0,amarilla,Yellow Card,False,False,Carlos Vivas
 16112,401850877,2919,58,0,amarilla,Yellow Card,False,False,Dayro Moreno
@@ -16144,7 +16144,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 16143,401850755,4928,90,5,roja,Red Card,False,False,Cristian Santander
 16144,401850755,8109,90,5,roja,Red Card,False,False,José Cavadía
 16145,401850880,5485,28,0,amarilla,Yellow Card,False,False,Johan Caicedo
-16146,401850880,5488,64,0,gol,Goal,False,False,Franco Fagundez
+16146,401850880,5488,64,0,gol,Goal,False,False,Franco Fagúndez
 16147,401850880,5488,70,0,gol,Goal,False,False,Hugo Rodallega
 16148,401850880,5485,77,0,amarilla,Yellow Card,False,False,Matías Pisano
 16149,401850880,5485,79,0,amarilla,Yellow Card,False,False,Juan Garavito
@@ -16218,9 +16218,9 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 16217,401850887,7445,81,0,amarilla,Yellow Card,False,False,Johan Caballero
 16218,401850887,7445,85,0,gol,Goal,False,False,Joan Castro
 16219,401850892,2919,36,0,amarilla,Yellow Card,False,False,Juan Castano
-16220,401850892,2919,46,0,gol,Goal,False,False,Lucho Sánchez
+16220,401850892,2919,46,0,gol,Goal,False,False,Luis Sánchez
 16221,401850892,5264,52,0,amarilla,Yellow Card,False,False,Alfredo Morelos
-16222,401850892,2919,58,0,amarilla,Yellow Card,False,False,Lucho Sánchez
+16222,401850892,2919,58,0,amarilla,Yellow Card,False,False,Luis Sánchez
 16223,401850892,2919,86,0,amarilla,Yellow Card,False,False,Jefry Zapata
 16224,401850892,5264,90,0,amarilla,Yellow Card,False,False,Juan Zapata
 16225,401850890,5480,8,0,gol,Goal,False,False,Santiago Mera
@@ -16282,7 +16282,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 16281,401850894,7445,18,0,amarilla,Yellow Card,False,False,Dannovi Quinones
 16282,401850894,7445,18,0,amarilla,Yellow Card,False,False,Johan Caballero
 16283,401850894,7445,49,0,gol,Goal,False,False,Fabricio Sanguinetti
-16284,401850894,5488,50,0,amarilla,Yellow Card,False,False,Franco Fagundez
+16284,401850894,5488,50,0,amarilla,Yellow Card,False,False,Franco Fagúndez
 16285,401850894,7445,50,0,amarilla,Yellow Card,False,False,Ian Poveda-Ocampo
 16286,401850894,5488,70,0,gol,Penalty - Scored,True,False,Hugo Rodallega
 16287,401850894,5488,74,0,gol,Goal - Header,False,False,Emanuel Olivera
@@ -16382,7 +16382,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 16381,401872652,4815,7,0,amarilla,Yellow Card,False,False,Guillermo Paiva
 16382,401872652,4815,37,0,gol,Own Goal,False,True,Iván Scarpeta
 16383,401872652,5488,70,0,amarilla,Yellow Card,False,False,Daniel Torres
-16384,401872652,5488,72,0,amarilla,Yellow Card,False,False,Víctor Moreno
+16384,401872652,5488,72,0,amarilla,Yellow Card,False,False,Victor Moreno
 16385,401872652,5488,85,0,gol,Penalty - Scored,True,False,Hugo Rodallega
 16386,401872653,5264,7,0,amarilla,Yellow Card,False,False,Jorman Campuzano
 16387,401872653,5264,53,0,gol,Goal,False,False,Jorman Campuzano
@@ -16477,7 +16477,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 16476,401877988,7445,90,3,amarilla,Yellow Card,False,False,Ruben Manjarres
 16477,401877988,7445,90,4,amarilla,Yellow Card,False,False,
 16478,401877957,9762,11,0,amarilla,Yellow Card,False,False,John Ontaneda
-16479,401877957,5488,21,0,amarilla,Yellow Card,False,False,Franco Fagundez
+16479,401877957,5488,21,0,amarilla,Yellow Card,False,False,Franco Fagúndez
 16480,401877957,5488,26,0,amarilla,Yellow Card,False,False,Kilian Toscano
 16481,401877957,9762,28,0,amarilla,Yellow Card,False,False,Javier Mena
 16482,401877957,9762,54,0,gol,Goal,False,False,Andrés Ricaurte
@@ -16486,7 +16486,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 16485,401877957,9762,85,0,gol,Goal,False,False,Frank Lozano
 16486,401877957,9762,89,0,amarilla,Yellow Card,False,False,Jorge Soto
 16487,401877957,9762,89,0,amarilla,Yellow Card,False,False,
-16488,401877853,4928,20,0,gol,Goal,False,False,Jhon Solís
+16488,401877853,4928,20,0,gol,Goal,False,False,Jhon Solis
 16489,401877853,9761,26,0,amarilla,Yellow Card,False,False,Jesús Figueroa
 16490,401877853,4928,37,0,amarilla,Yellow Card,False,False,Ítalo Montaño
 16491,401877853,9761,55,0,amarilla,Yellow Card,False,False,Cristian Vergara
@@ -16507,7 +16507,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 16506,401878001,7915,64,0,amarilla,Yellow Card,False,False,Joel Contreras
 16507,401878001,7915,68,0,amarilla,Yellow Card,False,False,Juan Castilla
 16508,401878001,7915,69,0,gol,Goal - Header,False,False,Francisco Meza
-16509,401878001,6137,74,0,amarilla,Yellow Card,False,False,Edwin Castro
+16509,401878001,6137,74,0,amarilla,Yellow Card,False,False,Edwin Fabri Castro
 16510,401878001,6137,84,0,amarilla,Yellow Card,False,False,Brandon Caicedo
 16511,401878001,7915,90,2,amarilla,Yellow Card,False,False,Jhojan Escobar
 16512,401877856,5486,27,0,amarilla,Yellow Card,False,False,Luis Moreno
@@ -16734,7 +16734,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 16733,401877854,6137,90,2,amarilla,Yellow Card,False,False,Aldair Zárate
 16734,401877854,6137,90,4,amarilla,Yellow Card,False,False,Fabián Sambueza
 16735,401877964,8109,21,0,amarilla,Yellow Card,False,False,Rafael Carrascal
-16736,401877964,5488,33,0,amarilla,Yellow Card,False,False,Franco Fagundez
+16736,401877964,5488,33,0,amarilla,Yellow Card,False,False,Franco Fagúndez
 16737,401877964,8109,38,0,amarilla,Yellow Card,False,False,Luis Quiñones
 16738,401877964,8109,74,0,amarilla,Yellow Card,False,False,Jan Lucumí
 16739,401878002,6101,22,0,amarilla,Yellow Card,False,False,Joao Abonía
@@ -16852,7 +16852,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 16851,401877963,5488,43,0,amarilla,Yellow Card,False,False,Nahuel Bustos
 16852,401877963,4815,58,0,amarilla,Yellow Card,False,False,Luis Muriel
 16853,401877963,4815,66,0,gol,Goal,False,False,Luis Muriel
-16854,401877963,5488,88,0,gol,Goal - Header,False,False,Franco Fagundez
+16854,401877963,5488,88,0,gol,Goal - Header,False,False,Franco Fagúndez
 16855,401877963,4815,90,6,amarilla,Yellow Card,False,False,Mauro Silveira
 16856,401878039,5264,5,0,gol,Goal,False,False,Andrés Sarmiento
 16857,401878039,9761,8,0,amarilla,Yellow Card,False,False,Ever Meza
@@ -16912,10 +16912,10 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 16911,401877873,5485,77,0,amarilla,Yellow Card,False,False,Diego Chavez
 16912,401877873,5486,83,0,amarilla,Yellow Card,False,False,Fabio Delgado
 16913,401878011,5489,28,0,amarilla,Yellow Card,False,False,Anderson Angulo
-16914,401878011,5489,32,0,amarilla,Yellow Card,False,False,Lucho Sánchez
+16914,401878011,5489,32,0,amarilla,Yellow Card,False,False,Luis Sánchez
 16915,401878011,6101,45,0,amarilla,Yellow Card,False,False,Víctor Mejía
 16916,401878011,5489,45,1,amarilla,Yellow Card,False,False,Cristian Arrieta
-16917,401878011,5489,47,0,gol,Goal,False,False,Lucho Sánchez
+16917,401878011,5489,47,0,gol,Goal,False,False,Luis Sánchez
 16918,401878011,5489,69,0,gol,Goal,False,False,Kelvin Florez
 16919,401878011,5489,81,0,amarilla,Yellow Card,False,False,Jherson Mosquera
 16920,401878011,6101,83,0,amarilla,Yellow Card,False,False,Gustavo Torres
@@ -16926,14 +16926,14 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 16925,401878055,2919,41,0,gol,Goal,False,False,Jefry Zapata
 16926,401878055,4928,56,0,amarilla,Yellow Card,False,False,Sebastián Navarro
 16927,401878055,2919,57,0,amarilla,Yellow Card,False,False,Andrés Correa
-16928,401878055,4928,61,0,roja,Red Card,False,False,Jhon Solís
+16928,401878055,4928,61,0,roja,Red Card,False,False,Jhon Solis
 16929,401878055,2919,82,0,gol,Goal - Volley,False,False,Dayro Moreno
 16930,401877839,5484,6,0,gol,Goal,False,False,Daniel Ruíz
 16931,401877839,5484,27,0,amarilla,Yellow Card,False,False,Sebastián Valencia
 16932,401877839,5488,37,0,amarilla,Yellow Card,False,False,
 16933,401877839,5488,45,2,gol,Goal,False,False,Johan Torres
 16934,401877839,5484,46,0,amarilla,Yellow Card,False,False,Sergio Mosquera
-16935,401877839,5488,50,0,gol,Goal,False,False,Franco Fagundez
+16935,401877839,5488,50,0,gol,Goal,False,False,Franco Fagúndez
 16936,401877839,5484,52,0,amarilla,Yellow Card,False,False,Jhomier Guerrero
 16937,401877839,5484,60,0,amarilla,Yellow Card,False,False,Mateo García
 16938,401877839,5488,71,0,gol,Goal,False,False,Emerson Rodríguez
@@ -16983,14 +16983,14 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 16982,401877867,5485,90,1,amarilla,Yellow Card,False,False,Yeiler Goez
 16983,401877867,5485,90,2,roja,Red Card,False,False,Heiler Moreno
 16984,401877867,6101,90,8,amarilla,Yellow Card,False,False,Kevin Londoño
-16985,401877843,5488,17,0,gol,Goal,False,False,Franco Fagundez
+16985,401877843,5488,17,0,gol,Goal,False,False,Franco Fagúndez
 16986,401877843,5488,23,0,gol,Goal,False,False,Nahuel Bustos
 16987,401877843,4928,34,0,amarilla,Yellow Card,False,False,Joan Cajares
 16988,401877843,4928,66,0,amarilla,Yellow Card,False,False,Andrés Copete
 16989,401877843,5488,69,0,amarilla,Yellow Card,False,False,Daniel Torres
 16990,401877843,4928,77,0,gol,Own Goal,False,True,Nahuel Bustos
 16991,401877843,4928,84,0,amarilla,Yellow Card,False,False,Leonardo Pico
-16992,401877843,4928,90,1,gol,Goal,False,False,Jordan García
+16992,401877843,4928,90,1,gol,Goal,False,False,Jordan Garcia
 16993,401877889,4815,6,0,gol,Goal,False,False,Jeison Suárez
 16994,401877889,10309,9,0,gol,Goal - Header,False,False,Cristian Alvarez
 16995,401877889,4815,30,0,amarilla,Yellow Card,False,False,Jeison Suárez
@@ -17026,7 +17026,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 17025,401877872,5486,89,0,amarilla,Yellow Card,False,False,Santiago Aguilar
 17026,401878038,7915,18,0,gol,Goal,False,False,Néider Ospina
 17027,401878038,5489,23,0,gol,Goal,False,False,Sebastián Guzmán
-17028,401878038,5489,47,0,amarilla,Yellow Card,False,False,Lucho Sánchez
+17028,401878038,5489,47,0,amarilla,Yellow Card,False,False,Luis Sánchez
 17029,401878038,7915,57,0,amarilla,Yellow Card,False,False,Kevin Rincón
 17030,401878038,5489,65,0,gol,Goal - Header,False,False,Sergio Aguayo
 17031,401878038,7915,90,2,amarilla,Yellow Card,False,False,Juan Ramírez
@@ -17053,7 +17053,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 17052,401878026,10309,85,0,gol,Goal,False,False,Darwin López
 17053,401877962,5489,36,0,amarilla,Yellow Card,False,False,Edwar López
 17054,401877962,5488,42,0,amarilla,Yellow Card,False,False,Nahuel Bustos
-17055,401877962,5488,45,3,amarilla,Yellow Card,False,False,Víctor Moreno
+17055,401877962,5488,45,3,amarilla,Yellow Card,False,False,Victor Moreno
 17056,401877962,5488,61,0,gol,Goal,False,False,Nahuel Bustos
 17057,401877962,5488,65,0,amarilla,Yellow Card,False,False,Emanuel Olivera
 17058,401877962,5489,90,2,amarilla,Yellow Card,False,False,Jherson Mosquera
@@ -17126,7 +17126,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 17125,401878028,5480,36,0,gol,Goal - Header,False,False,Jhonier Camilo Alomía Díaz
 17126,401878028,5480,37,0,amarilla,Yellow Card,False,False,Yesus Cabrera
 17127,401878028,9761,67,0,amarilla,Yellow Card,False,False,Deiner Quiñónez
-17128,401878023,5489,3,0,amarilla,Yellow Card,False,False,Lucho Sánchez
+17128,401878023,5489,3,0,amarilla,Yellow Card,False,False,Luis Sánchez
 17129,401878023,2919,5,0,amarilla,Yellow Card,False,False,Jader Quiñónes
 17130,401878023,2919,8,0,gol,Goal,False,False,Dayro Moreno
 17131,401878023,2919,19,0,amarilla,Yellow Card,False,False,Juan Castano
@@ -17197,7 +17197,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 17196,401878003,5485,58,0,amarilla,Yellow Card,False,False,Juan Garavito
 17197,401878003,5485,77,0,amarilla,Yellow Card,False,False,Yeiler Goez
 17198,401878003,5485,90,0,amarilla,Yellow Card,False,False,Diego Chavez
-17199,401878045,4928,17,0,roja,Red Card,False,False,Jhon Solís
+17199,401878045,4928,17,0,roja,Red Card,False,False,Jhon Solis
 17200,401878045,4815,19,0,gol,Goal,False,False,Jermein Peña
 17201,401878045,4928,24,0,amarilla,Yellow Card,False,False,Andrés Copete
 17202,401878045,4815,26,0,gol,Penalty - Scored,True,False,Teófilo Gutiérrez
@@ -17246,7 +17246,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 17245,401877961,2672,64,0,amarilla,Yellow Card,False,False,Juan Dinenno
 17246,401877961,5488,76,0,amarilla,Yellow Card,False,False,Kilian Toscano
 17247,401877961,5488,87,0,roja,Red Card,False,False,Daniel Torres
-17248,401877961,5488,90,5,amarilla,Yellow Card,False,False,Franco Fagundez
+17248,401877961,5488,90,5,amarilla,Yellow Card,False,False,Franco Fagúndez
 17249,401877777,9762,3,0,amarilla,Yellow Card,False,False,Javier Mena
 17250,401877777,8109,9,0,amarilla,Yellow Card,False,False,Rafael Carrascal
 17251,401877777,9762,25,0,amarilla,Yellow Card,False,False,Frank Lozano
@@ -17268,13 +17268,13 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 17267,401878068,5480,73,0,amarilla,Yellow Card,False,False,Estiven Sarria
 17268,401878068,5480,86,0,gol,Goal,False,False,Alejandro Maya Giraldo
 17269,401878063,6137,2,0,gol,Goal,False,False,Enmerson Batalla
-17270,401878063,6137,12,0,gol,Goal,False,False,Edwin Castro
+17270,401878063,6137,12,0,gol,Goal,False,False,Edwin Fabri Castro
 17271,401878063,2919,34,0,amarilla,Yellow Card,False,False,Helieyker Guzman
 17272,401878063,6137,40,0,amarilla,Yellow Card,False,False,Luciano Pons
 17273,401878063,6137,45,0,amarilla,Yellow Card,False,False,Fredy Hinestroza
 17274,401878063,6137,59,0,gol,Goal,False,False,Felix Charrupí
 17275,401878063,2919,61,0,gol,Goal,False,False,Dayro Moreno
-17276,401878063,6137,77,0,amarilla,Yellow Card,False,False,Edwin Castro
+17276,401878063,6137,77,0,amarilla,Yellow Card,False,False,Edwin Fabri Castro
 17277,401878063,6137,77,0,amarilla,Yellow Card,False,False,Diego Novoa
 17278,401878063,6137,89,0,amarilla,Yellow Card,False,False,
 17279,401878063,6137,90,5,amarilla,Yellow Card,False,False,Fredy Salazar
@@ -17318,7 +17318,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 17317,401877898,9761,81,0,amarilla,Yellow Card,False,False,Sebastián Quiñones
 17318,401877898,10309,90,7,amarilla,Yellow Card,False,False,Andrés Alfonso
 17319,401877886,4928,6,0,amarilla,Yellow Card,False,False,Yesid Díaz
-17320,401877886,4928,10,0,amarilla,Yellow Card,False,False,Jordan García
+17320,401877886,4928,10,0,amarilla,Yellow Card,False,False,Jordan Garcia
 17321,401877886,5489,27,0,amarilla,Yellow Card,False,False,Homer Martínez
 17322,401877886,5489,30,0,gol,Own Goal,False,True,Yesid Díaz
 17323,401877886,4928,33,0,amarilla,Yellow Card,False,False,Santiago Vivas
@@ -17452,7 +17452,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 17451,401877960,5488,52,0,amarilla,Yellow Card,False,False,Emanuel Olivera
 17452,401877960,2690,58,0,amarilla,Yellow Card,False,False,Luis Escorcia
 17453,401877960,5488,73,0,amarilla,Yellow Card,False,False,Daniel Torres
-17454,401877960,5488,87,0,gol,Goal - Header,False,False,Víctor Moreno
+17454,401877960,5488,87,0,gol,Goal - Header,False,False,Victor Moreno
 17455,401877960,2690,90,1,amarilla,Yellow Card,False,False,Didier Moreno
 17456,401877960,2690,90,1,amarilla,Yellow Card,False,False,Alfonso Simarra
 17457,401877883,5489,54,0,amarilla,Yellow Card,False,False,Brayan Rovira
@@ -17524,12 +17524,12 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 17523,401877915,2690,80,0,amarilla,Yellow Card,False,False,John Montaño
 17524,401877915,2690,84,0,gol,Goal - Header,False,False,Carlos Gonzalez
 17525,401877915,2690,87,0,amarilla,Yellow Card,False,False,Baldomero Perlaza
-17526,401877951,6137,35,0,gol,Goal,False,False,Edwin Castro
+17526,401877951,6137,35,0,gol,Goal,False,False,Edwin Fabri Castro
 17527,401877951,6137,45,2,amarilla,Yellow Card,False,False,Aldair Gutiérrez
 17528,401877951,6137,64,0,amarilla,Yellow Card,False,False,Fabián Sambueza
 17529,401877951,9762,71,0,amarilla,Yellow Card,False,False,Matías Ramírez
 17530,401877951,9762,74,0,amarilla,Yellow Card,False,False,Andres Mosquera
-17531,401877951,6137,90,2,amarilla,Yellow Card,False,False,Edwin Castro
+17531,401877951,6137,90,2,amarilla,Yellow Card,False,False,Edwin Fabri Castro
 17532,401877951,9762,90,7,amarilla,Yellow Card,False,False,Jorge Soto
 17533,401877951,6137,90,8,amarilla,Yellow Card,False,False,Cristopher Fiermarin
 17534,401877951,9762,90,10,gol,Penalty - Scored,True,False,Jorge Soto
@@ -17644,10 +17644,10 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 17643,401878012,2672,63,0,gol,Goal,False,False,Steven Rodríguez
 17644,401878012,7915,67,0,amarilla,Yellow Card,False,False,Juan Ramírez
 17645,401878012,7915,80,0,roja,Red Card,False,False,Howell Mena
-17646,401877844,5488,5,0,gol,Goal,False,False,Franco Fagundez
+17646,401877844,5488,5,0,gol,Goal,False,False,Franco Fagúndez
 17647,401877844,10309,61,0,amarilla,Yellow Card,False,False,Jonathan Lovera
-17648,401877844,5488,77,0,amarilla,Yellow Card,False,False,Franco Fagundez
-17649,401877844,5488,81,0,gol,Goal,False,False,Franco Fagundez
+17648,401877844,5488,77,0,amarilla,Yellow Card,False,False,Franco Fagúndez
+17649,401877844,5488,81,0,gol,Goal,False,False,Franco Fagúndez
 17650,401877844,10309,90,2,gol,Goal,False,False,Andrés Rentería
 17651,401877844,5488,90,2,amarilla,Yellow Card,False,False,Omar Fernández
 17652,401877877,5264,13,0,gol,Goal,False,False,Edwin Cardona
@@ -17711,7 +17711,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 17710,401877918,5485,33,0,gol,Goal,False,False,Enrique Serje
 17711,401877918,5489,43,0,amarilla,Yellow Card,False,False,Homer Martínez
 17712,401877918,5489,51,0,amarilla,Yellow Card,False,False,Juan Mera
-17713,401877918,5489,74,0,amarilla,Yellow Card,False,False,Lucho Sánchez
+17713,401877918,5489,74,0,amarilla,Yellow Card,False,False,Luis Sánchez
 17714,401877918,5485,75,0,amarilla,Yellow Card,False,False,Juan Garavito
 17715,401877918,5485,75,0,amarilla,Yellow Card,False,False,Nicolás Gil
 17716,401877918,5485,86,0,amarilla,Yellow Card,False,False,Harrinson Mancilla
@@ -17726,7 +17726,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 17725,401878065,7915,82,0,roja,Red Card,False,False,Alejandro Moralez
 17726,401878065,10309,90,3,amarilla,Yellow Card,False,False,Johan Esteban Beltran
 17727,401878065,10309,90,6,amarilla,Yellow Card,False,False,Juan Franco
-17728,401877841,5488,31,0,gol,Goal,False,False,Franco Fagundez
+17728,401877841,5488,31,0,gol,Goal,False,False,Franco Fagúndez
 17729,401877841,6137,47,0,roja,Red Card,False,False,Carlos Romaña
 17730,401877841,5488,55,0,amarilla,Yellow Card,False,False,Hugo Rodallega
 17731,401877841,6137,63,0,amarilla,Yellow Card,False,False,Fabián Sambueza
@@ -17765,18 +17765,18 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 17764,401877878,7445,73,0,gol,Penalty - Scored,True,False,Fabricio Sanguinetti
 17765,401877878,2690,82,0,amarilla,Yellow Card,False,False,Didier Moreno
 17766,401877878,7445,90,2,gol,Goal,False,False,Diego Duarte
-17767,401878035,4928,33,0,amarilla,Yellow Card,False,False,Jordan García
-17768,401878035,4928,52,0,gol,Goal,False,False,Jordan García
+17767,401878035,4928,33,0,amarilla,Yellow Card,False,False,Jordan Garcia
+17768,401878035,4928,52,0,gol,Goal,False,False,Jordan Garcia
 17769,401878035,8109,55,0,gol,Goal,False,False,Yeison Guzmán
 17770,401878035,8109,63,0,gol,Goal,False,False,Jhon Palacios
 17771,401877845,5488,16,0,amarilla,Yellow Card,False,False,Kilian Toscano
-17772,401877845,5488,22,0,amarilla,Yellow Card,False,False,Víctor Moreno
+17772,401877845,5488,22,0,amarilla,Yellow Card,False,False,Victor Moreno
 17773,401877845,5264,24,0,gol,Goal,False,False,Elías Cabrera
 17774,401877845,5264,28,0,gol,Own Goal,False,True,Emanuel Olivera
 17775,401877845,5264,38,0,amarilla,Yellow Card,False,False,Andres Román
 17776,401877845,5488,69,0,amarilla,Yellow Card,False,False,Jáder Obrian
 17777,401877845,5264,71,0,amarilla,Yellow Card,False,False,Andrés Marín
-17778,401877845,5488,82,0,amarilla,Yellow Card,False,False,Franco Fagundez
+17778,401877845,5488,82,0,amarilla,Yellow Card,False,False,Franco Fagúndez
 17779,401877845,5264,84,0,amarilla,Yellow Card,False,False,Emanuel Benitez
 17780,401877995,10309,3,0,amarilla,Yellow Card,False,False,Juan Franco
 17781,401877995,5486,31,0,amarilla,Yellow Card,False,False,Jhon Largacha
@@ -17834,11 +17834,11 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 17833,401877914,6137,76,0,gol,Penalty - Scored,True,False,Luciano Pons
 17834,401877914,6137,82,0,amarilla,Yellow Card,False,False,Aldair Gutiérrez
 17835,401877914,5264,90,4,amarilla,Yellow Card,False,False,Juan Manuel Rengifo
-17836,401877912,5489,13,0,gol,Goal,False,False,Lucho Sánchez
-17837,401877912,5489,16,0,gol,Goal,False,False,Lucho Sánchez
+17836,401877912,5489,13,0,gol,Goal,False,False,Luis Sánchez
+17837,401877912,5489,16,0,gol,Goal,False,False,Luis Sánchez
 17838,401877912,5489,18,0,gol,Goal,False,False,Ever Valencia
 17839,401877912,5486,34,0,amarilla,Yellow Card,False,False,Carlos Cruz
-17840,401877912,5489,39,0,amarilla,Yellow Card,False,False,Lucho Sánchez
+17840,401877912,5489,39,0,amarilla,Yellow Card,False,False,Luis Sánchez
 17841,401877912,5486,42,0,amarilla,Yellow Card,False,False,Walmer Pacheco
 17842,401877912,5489,44,0,amarilla,Yellow Card,False,False,Juan Mera
 17843,401877912,5486,45,2,gol,Penalty - Scored,True,False,Jordy Monroy
@@ -17899,7 +17899,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 17898,401878041,5486,90,2,amarilla,Yellow Card,False,False,Marco Pérez
 17899,401878041,5264,90,4,gol,Own Goal,False,True,Yimy Gómez
 17900,401878041,5264,90,5,amarilla,Yellow Card,False,False,César Haydar
-17901,401877958,5488,11,0,gol,Goal,False,False,Franco Fagundez
+17901,401877958,5488,11,0,gol,Goal,False,False,Franco Fagúndez
 17902,401877958,5485,25,0,amarilla,Yellow Card,False,False,Hervin Goyes
 17903,401877958,5488,34,0,gol,Own Goal,False,True,Luis Enrique Medina Lucumi
 17904,401877958,5485,59,0,amarilla,Yellow Card,False,False,Samuel Andres Portes Cardozo
@@ -18068,8 +18068,8 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 18067,401934706,2672,73,0,amarilla,Yellow Card,False,False,Johan Andrés Martínez
 18068,401934706,8109,89,0,amarilla,Yellow Card,False,False,Yani Quintero
 18069,401934687,2919,21,0,amarilla,Yellow Card,False,False,Jader Quiñónes
-18070,401934687,5488,25,0,amarilla,Yellow Card,False,False,Víctor Moreno
-18071,401934687,5488,45,1,gol,Goal,False,False,Franco Fagundez
+18070,401934687,5488,25,0,amarilla,Yellow Card,False,False,Victor Moreno
+18071,401934687,5488,45,1,gol,Goal,False,False,Franco Fagúndez
 18072,401934687,5488,45,4,amarilla,Yellow Card,False,False,
 18073,401934687,5488,48,0,amarilla,Yellow Card,False,False,Daniel Torres
 18074,401934687,5488,62,0,gol,Goal - Header,False,False,Emanuel Olivera
@@ -18118,7 +18118,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 18117,401936045,5264,11,0,amarilla,Yellow Card,False,False,Andrés Sarmiento
 18118,401936045,5264,24,0,amarilla,Yellow Card,False,False,Andrés Reyes
 18119,401936045,5264,44,0,gol,Penalty - Scored,True,False,Alfredo Morelos
-18120,401936045,5488,45,2,amarilla,Yellow Card,False,False,Víctor Moreno
+18120,401936045,5488,45,2,amarilla,Yellow Card,False,False,Victor Moreno
 18121,401936045,5488,52,0,amarilla,Yellow Card,False,False,Emanuel Olivera
 18122,401936045,5488,60,0,gol,Goal,False,False,Emerson Rodríguez
 18123,401936045,5264,64,0,amarilla,Yellow Card,False,False,Marlos Moreno
@@ -18151,7 +18151,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 18150,401936042,5488,83,0,amarilla,Yellow Card,False,False,Nahuel Bustos
 18151,401936042,5264,85,0,amarilla,Yellow Card,False,False,Juan Manuel Rengifo
 18152,401936042,5264,90,2,amarilla,Yellow Card,False,False,Alfredo Morelos
-18153,401936042,5488,90,3,amarilla,Yellow Card,False,False,Franco Fagundez
+18153,401936042,5488,90,3,amarilla,Yellow Card,False,False,Franco Fagúndez
 18154,401936042,5488,90,3,amarilla,Yellow Card,False,False,Hugo Rodallega
 18155,401936042,5488,90,6,roja,Red Card,False,False,Andrés Mosquera
 18156,401936042,5488,90,14,amarilla,Yellow Card,False,False,Omar Fernández
@@ -18212,3 +18212,18 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 18211,401937812,2672,67,0,amarilla,Yellow Card,False,False,Leyser Chaverra
 18212,401937812,5484,75,0,amarilla,Yellow Card,False,False,Rodrigo Urena
 18213,401937812,2672,81,0,amarilla,Yellow Card,False,False,Steven Rodríguez
+18214,401937813,2919,34,0,amarilla,Yellow Card,False,False,Andrés Correa
+18215,401937813,2919,52,0,gol,Goal,False,False,Dayro Moreno
+18216,401937813,5264,57,0,gol,Goal,False,False,Andres Román
+18217,401937813,2919,73,0,gol,Goal,False,False,Michael Barrios
+18218,401937813,2919,79,0,amarilla,Yellow Card,False,False,Jaime Alvarado Hoyos
+18219,401937813,2919,90,0,amarilla,Yellow Card,False,False,Juan Castano
+18220,401937813,5264,90,0,amarilla,Yellow Card,False,False,Neider Parra
+18221,401937813,5264,90,4,gol,Goal,False,False,James Rodríguez
+18222,401937810,5488,34,0,amarilla,Yellow Card,False,False,Franco Fagúndez
+18223,401937810,2690,45,0,amarilla,Yellow Card,False,False,Eder Chaux
+18224,401937810,5488,45,2,amarilla,Yellow Card,False,False,Emanuel Olivera
+18225,401937810,5488,54,0,gol,Goal,False,False,Franco Fagúndez
+18226,401937810,5488,74,0,amarilla,Yellow Card,False,False,Victor Moreno
+18227,401937810,5488,79,0,amarilla,Yellow Card,False,False,Iván Scarpeta
+18228,401937810,5488,90,1,gol,Goal,False,False,Hugo Rodallega
