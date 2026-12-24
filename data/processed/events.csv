@@ -7310,7 +7310,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 7309,690704,4815,98,0,gol,Penalty - Scored,True,False,Léider Berrío
 7310,693593,10309,29,0,gol,Goal,False,False,Juan Camilo Roa
 7311,693593,9773,60,0,amarilla,Yellow Card,False,False,Santiago Roa Reyes
-7312,693588,5486,9,0,amarilla,Yellow Card,False,False,Nicolas Rengifo
+7312,693588,5486,9,0,amarilla,Yellow Card,False,False,Nicolás Rengifo
 7313,693588,5486,51,0,amarilla,Yellow Card,False,False,Carlos Garcés
 7314,693588,2672,68,0,amarilla,Yellow Card,False,False,Onel Acosta
 7315,693588,2672,69,0,amarilla,Yellow Card,False,False,Francisco Meza
@@ -7441,7 +7441,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 7440,693596,7445,79,0,amarilla,Yellow Card,False,False,Washington Ortega
 7441,693596,10309,84,0,amarilla,Yellow Card,False,False,Jaime Díaz
 7442,693594,5486,8,0,amarilla,Yellow Card,False,False,Jean Carlos Pestaña
-7443,693594,5486,31,0,amarilla,Yellow Card,False,False,Nicolas Rengifo
+7443,693594,5486,31,0,amarilla,Yellow Card,False,False,Nicolás Rengifo
 7444,693594,2690,41,0,amarilla,Yellow Card,False,False,Diego Moreno
 7445,693594,2690,57,0,amarilla,Yellow Card,False,False,Brayan Léon Muñiz
 7446,693594,2690,75,0,gol,Goal,False,False,Jaime Peralta
@@ -15882,7 +15882,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 15881,401850850,5488,90,8,amarilla,Yellow Card,False,False,Johan Torres
 15882,401850851,6101,90,5,amarilla,Yellow Card,False,False,Omar Albornoz
 15883,401850851,5264,90,6,amarilla,Yellow Card,False,False,César Haydar
-15884,401850852,5486,8,0,amarilla,Yellow Card,False,False,Nicolas Rengifo
+15884,401850852,5486,8,0,amarilla,Yellow Card,False,False,Nicolás Rengifo
 15885,401850852,5480,10,0,amarilla,Yellow Card,False,False,Juan Díaz
 15886,401850852,5480,45,3,amarilla,Yellow Card,False,False,Arlen Banguero
 15887,401850852,5480,51,0,amarilla,Yellow Card,False,False,Oscar Caicedo
@@ -15982,7 +15982,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 15981,401850861,5486,43,0,amarilla,Yellow Card,False,False,Juan Urrea
 15982,401850861,5486,53,0,amarilla,Yellow Card,False,False,Carlos Cruz
 15983,401850861,5486,65,0,amarilla,Yellow Card,False,False,Walmer Pacheco
-15984,401850861,5486,67,0,amarilla,Yellow Card,False,False,Nicolas Rengifo
+15984,401850861,5486,67,0,amarilla,Yellow Card,False,False,Nicolás Rengifo
 15985,401850861,2919,81,0,amarilla,Yellow Card,False,False,Andrés Roa
 15986,401850861,2919,90,0,roja,Red Card,False,False,Juan Castano
 15987,401850862,5489,12,0,amarilla,Yellow Card,False,False,Jersson González
@@ -17537,7 +17537,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 17536,401878008,4815,5,0,gol,Goal - Header,False,False,Jermein Peña
 17537,401878008,5486,25,0,amarilla,Yellow Card,False,False,Manuel Alejandro Diaz Hernandez
 17538,401878008,4815,36,0,amarilla,Yellow Card,False,False,Jermein Peña
-17539,401878008,5486,44,0,amarilla,Yellow Card,False,False,Nicolas Rengifo
+17539,401878008,5486,44,0,amarilla,Yellow Card,False,False,Nicolás Rengifo
 17540,401878008,4815,47,0,amarilla,Yellow Card,False,False,Daniel Socarras
 17541,401878008,5486,49,0,amarilla,Yellow Card,False,False,Ederson Moreno
 17542,401878008,5486,58,0,gol,Goal,False,False,Anderson Plata
