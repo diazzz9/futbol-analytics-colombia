@@ -9992,7 +9992,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 9991,714282,2672,38,0,amarilla,Yellow Card,False,False,Yulián Gómez
 9992,714282,5264,71,0,gol,Goal,False,False,Joan Castro
 9993,714282,2672,85,0,amarilla,Yellow Card,False,False,Kelvin Osorio
-9994,714282,5264,88,0,amarilla,Yellow Card,False,False,Luis Marquínez
+9994,714282,5264,88,0,amarilla,Yellow Card,False,False,Luis Marquinez
 9995,714282,2672,90,0,gol,Goal,False,False,Andrey Estupiñán
 9996,714282,2672,90,3,amarilla,Yellow Card,False,False,Alexander Mejía
 9997,714282,5264,90,3,amarilla,Yellow Card,False,False,Andrés Sarmiento
@@ -10847,7 +10847,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 10846,730328,5264,17,0,amarilla,Yellow Card,False,False,Faber Gil
 10847,730328,5264,45,3,amarilla,Yellow Card,False,False,Alfredo Morelos
 10848,730328,7445,50,0,amarilla,Yellow Card,False,False,Felipe Acosta
-10849,730328,5264,69,0,roja,Red Card,False,False,Luis Marquínez
+10849,730328,5264,69,0,roja,Red Card,False,False,Luis Marquinez
 10850,730328,7445,81,0,amarilla,Yellow Card,False,False,Beckham Castro
 10851,730328,5264,85,0,gol,Goal,False,False,Andrés Salazar
 10852,730328,7445,90,5,roja,Red Card,False,False,Brayan Montaño
