@@ -11615,7 +11615,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 11614,730414,5485,5,0,amarilla,Yellow Card,False,False,Juan Franco
 11615,730414,5485,35,0,amarilla,Yellow Card,False,False,Deiner Quiñónez
 11616,730414,2672,35,0,amarilla,Yellow Card,False,False,Rafael Bustamante
-11617,730414,5485,40,0,amarilla,Yellow Card,False,False,Kevin López
+11617,730414,5485,40,0,amarilla,Yellow Card,False,False,Kevin Lopez
 11618,730414,5485,42,0,gol,Goal - Header,False,False,Andrés Alarcón
 11619,730414,5485,51,0,amarilla,Yellow Card,False,False,Mauricio Castano
 11620,730414,2672,51,0,amarilla,Yellow Card,False,False,Fabián Viáfara
@@ -14403,7 +14403,7 @@ event_id,match_id,team_id,minute,added_time,kind,detail,penalty,own_goal,player
 14402,759730,6137,17,0,amarilla,Yellow Card,False,False,Neyder Moreno
 14403,759730,5485,24,0,gol,Goal - Header,False,False,Yoshan Valois
 14404,759730,6137,29,0,amarilla,Yellow Card,False,False,Aldair Zárate
-14405,759730,5485,56,0,amarilla,Yellow Card,False,False,Kevin López
+14405,759730,5485,56,0,amarilla,Yellow Card,False,False,Kevin Lopez
 14406,759730,5485,69,0,amarilla,Yellow Card,False,False,José Bernal
 14407,759730,5485,75,0,amarilla,Yellow Card,False,False,Johan Caicedo
 14408,759730,6137,90,3,amarilla,Yellow Card,False,False,Leonardo Flores
